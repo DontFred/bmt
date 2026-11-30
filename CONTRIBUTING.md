@@ -9,20 +9,40 @@ Abgabe/Präsentation: **5. Januar 2027**.
 2. Du legst einen Branch an, der zum Issue passt (siehe unten).
 3. Du committest klein und oft und hältst dich dabei an die Commit-Konvention.
 4. Du öffnest einen Pull Request mit `Closes #<nr>`. **Eine andere Person** aus dem Team reviewt ihn, dann wird er mit *Squash & Merge* übernommen.
-5. Was die Gruppe gemeinsam entscheidet (z. B. Wege oder Kriterien), wird **im Issue-Kommentar** festgehalten, nicht nur in WhatsApp oder Discord.
+5. Was die Gruppe gemeinsam entscheidet (z. B. Wege oder Kriterien), wird **im Issue-Kommentar** festgehalten, nicht nur in der WhatsApp-Gruppe.
+
+## Team & Zuständigkeiten
+
+| Person | Strang | Ordner | Issues |
+|---|---|---|---|
+| Fred | Geschäftsmodell & Fähigkeiten, Technologie & Operations | `analyse/geschaeftsmodell/`, `analyse/technologie/` | #5, #6, #12 |
+| Mats | Markt, Kundschaft, Customer Journey | `analyse/markt-kunden/` | #7, #8, #13 |
+| Bennet | Finanzen & Wirtschaftlichkeit | `rechnung/` | #14–#20 |
+| Nick | Kapitalmarkt & Stakeholder | `analyse/stakeholder/` | #9, #20 |
+| Morgan | Evidenz & Quellen, Dossier-Redaktion | `nachweise/`, `dossier/` | #2, #3, #4, #25, #26 |
+| alle | Problemhypothese, Wege, Entscheidung, Umsetzung, Präsentation | `analyse/gemeinsam/`, `praesentation/` | #1, #10, #11, #21–#24, #27–#29 |
+
+Kommunikation läuft über die **WhatsApp-Gruppe**. Entscheidungen werden zusätzlich im Issue festgehalten.
 
 ## Ordnerstruktur
 
-| Ordner | Inhalt |
-|---|---|
-| `docs/` | Fallstudie (PDF), Aufgabenstellung, Zusatzquellen |
-| `analyse/` | Arbeitsstände der Stränge (Geschäftsmodell, Markt, Technik, Stakeholder …) |
-| `rechnung/` | Wirtschaftlichkeitsrechnung nach Anlage 7 (Tabellenmodell + Export) |
-| `nachweise/` | Claim-Evidence-Register, KI-Entscheidungsprotokoll, Methodenbegründung |
-| `dossier/` | Case-Dossier (Entscheidungsvorlage) |
-| `praesentation/` | Folien, Sprechnotizen, Q&A-Vorbereitung |
+```
+docs/                 Fallstudie (PDF), Aufgabenstellung, Zusatzquellen
+analyse/
+  geschaeftsmodell/   BMC Ist/Soll, VRIO, Wege-Steckbriefe        (Fred)
+  technologie/        Wertkette, Übertragbarkeit, Batteriereife   (Fred)
+  markt-kunden/       Kunden, Five Forces, Customer Journey       (Mats)
+  stakeholder/        Stakeholder-Map, Prospekt-Check             (Nick)
+  gemeinsam/          Problemhypothese, drei Wege                 (alle)
+rechnung/             wanshou-rechnung.xlsx + export/             (Bennet)
+nachweise/            Faktenbasis, Register, KI-Protokoll, Methoden, Quellen (Morgan)
+dossier/              Case-Dossier                                (Morgan + alle)
+praesentation/        Folien, Sprechnotizen, Q&A                  (alle)
+```
 
-Dateinamen sind klein geschrieben, ohne Leerzeichen und Umlaute, z. B. `analyse/vrio-wanshou.md`.
+Dateinamen sind klein geschrieben, ohne Leerzeichen und Umlaute, z. B. `analyse/geschaeftsmodell/vrio.md`.
+
+**Excel:** Die Rechnung liegt in genau einer Datei, `rechnung/wanshou-rechnung.xlsx`. Excel lässt sich in Git nicht mergen. Deshalb bearbeitet immer nur eine Person die Datei und sagt vorher in der WhatsApp-Gruppe Bescheid. Details stehen in `rechnung/README.md`.
 
 ## Commit-Konvention
 

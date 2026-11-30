@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Office-Sperrdateien
+~$*
+*.tmp
+
+# Editor
+.vscode/
+.idea/
