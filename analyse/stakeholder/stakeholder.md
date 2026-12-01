@@ -167,7 +167,7 @@ quadrantChart
 
 | Nr. | Aussage | Typ | Fundstelle | Prüfung |
 |---|---|---|---|---|
-| S1 | „den größten Batteriehersteller der Welt“ (Tang) | Figurenaussage | [Rusn26, Szene „Der Anruf des Fonds“] | widerspricht [Rusn26, Anlage 4a]; laut [Rusn26, Anlage 3a] Ziel |
+| S1 | „den größten Batteriehersteller der Welt“ (Tang) | Figurenaussage | [Rusn26, Szene „Der Anruf des Fonds“] | nicht gestützt: [Rusn26, Anlage 4a] nennt nur Rangfolgen je Batterietyp (in keinem Typ Marktführer), keine Gesamtrangfolge; laut [Rusn26, Anlage 3a] Ziel |
 | S2 | „schnell zehn Prozent unseres Batterieumsatzes weg“ (Lin) | Figurenaussage | [Rusn26, Szene „Der Anruf des Fonds“] | Obergrenze der Schätzung [Rusn26, Anlage 7c, Nr. 7] |
 | S3 | „weil wir billiger sind“ (Tang) | Figurenaussage | [Rusn26, Szene „Der Anruf des Fonds“] | nicht direkt belegt; Untergrenze der Schätzung (IR: kein Effekt) [Rusn26, Anlage 7c, Nr. 7] |
 | S4 | Fonds verkaufen, falls an den Geschichten „etwas dran“ ist (Szeto) | Figurenaussage (bedingte Absicht) | [Rusn26, Szene „Der Anruf des Fonds“] | kein beobachtetes Verhalten; Kurs kaum bewegt |
