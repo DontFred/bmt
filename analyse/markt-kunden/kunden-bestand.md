@@ -56,7 +56,15 @@ Effekt [Rusn26, Anlage 7c Nr. 7]. Beide Schätzungen stammen aus Bereichen,
 die jeweils ihre eigene Sicht vertreten. Deshalb rechnen wir die Spanne von
 0, 5 und 10 % durch.
 
-##  Quellen
+### 4. Bedeutung für die Entscheidung
 
-- [Rusn26, Szene „Der Anruf des Fonds“]
-- [Rusn26, Anlage 2b, 4a, 4c, 7c]
+Weil Lithium die am schnellsten wachsende Umsatzquelle ist
+[Rusn26, Anlage 2a] und die Kunden auf Zuverlässigkeit achten, muss jeder
+Weg sicherstellen, dass genug Mittel übrig sind, um weiter in Lithium zu
+investieren, und dass die Großkunden Wanshou weiter als verlässlichen
+Lieferanten sehen.
+
+## Quellen
+
+- [Rusn26, Szene „Nachtschicht“], [Rusn26, Szene „Der Anruf des Fonds“]
+- [Rusn26, Anlage 1, 2a, 2b, 2c, 4a, 7b, 7c]
