@@ -7,10 +7,10 @@
 
 ### Batteriemarkt 2001
 
-- **Volumen:** …
-- **Preisverfall:** …
-- **Konzentration:** …
-- **Position Wanshou:** …
+- **Volumen:** Weltmarkt 2001 rund 490 Mrd. Yen (≈ 4 Mrd. US-Dollar, ≈ 34 Mrd. Yuan) bei rund 2,7 Mrd. Zellen; ohne Blei-Säure-Akkus und nicht wiederaufladbare Batterien [Rusn26, Anlage 4a].
+-  **Preisverfall:** Marktwert −17 % gegenüber 2000; je Typ Li-Ionen rund −11 %, NiCd rund −21 %, NiMH rund −32 %; laut Bericht fallen die Stückpreise aller Batterietypen [Rusn26, Anlage 4a].
+- **Konzentration:** Die drei größten Hersteller haben bei Li-Ionen rund 60 %, bei NiCd über 80 %, bei NiMH rund drei Viertel der Stückzahl; japanische Hersteller liefern rund vier Fünftel aller Zellen [Rusn26, Anlage 4a].
+- **Position Wanshou:** In China nach Stückzahl bei Li-Ionen und NiCd Nr. 1, bei NiMH Nr. 2; weltweit nach Wert überall hinter oder unter den größeren Anbietern (siehe Abgleich unten) [Rusn26, Anlage 4a].
 
 **Abgleich Broschüre (4b) mit Marktforschung (4a)**
 
