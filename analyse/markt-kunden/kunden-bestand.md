@@ -21,6 +21,24 @@ die wichtigste Gruppe, weil Lithium-Akkus laut Falltext vor allem in
 Handys gehen [Rusn26, Szene „Nachtschicht“]. Belegt ist das nicht, weil
 der Fall Umsätze nur nach Produkten und nicht nach Kunden nennt.
 
+### 2. Kaufgründe
+
+| Kaufgrund | Hinweis | Fundstelle | Einstufung |
+|---|---|---|---|
+| Preis bzw. Kosten | Handarbeit statt teurer Roboter | [Rusn26, Anlage 2c] | Fallfakt |
+| Preis bzw. Kosten | Personalaufwand rund ein Zehntel des Umsatzes | [Rusn26, Anlage 2a] | Fallfakt |
+| Preis bzw. Kosten | Tang: Kunden kaufen, weil Wanshou billiger ist | [Rusn26, Szene „Der Anruf des Fonds“] | Aussage einer Figur, nicht belegt |
+| Qualität und Zuverlässigkeit | 2001 Qualifizierung durch großen Handyhersteller | [Rusn26, Anlage 1] | Fallfakt |
+| Qualität und Zuverlässigkeit | Lin: Prüfer kommen oft | [Rusn26, Szene „Nachtschicht“] | Aussage einer Figur |
+
+Einen Preis nennt der Fall nicht. Wie groß der Preisvorteil gegenüber den
+Japanern ist, ist deshalb nicht belegt. Dass Qualität ein Kaufgrund ist,
+leiten wir aus Qualifizierung und Prüfungen ab (eigene Deutung).
+
+Die Bruttomarge liegt bei rund 42 % [Rusn26, Anlage 2a]. Das bedeutet, dass
+wir momentan noch viel Gewinn pro Verkauf erzielen. Weil die Verkaufspreise
+fallen [Rusn26, Anlage 4a], sinkt dieser Gewinn allerdings, wenn die Kosten
+nicht durch Investitionen mitsinken.
 ## Quellen
 
 - [Rusn26, Szene „Der Anruf des Fonds“]
