@@ -39,7 +39,24 @@ Die Bruttomarge liegt bei rund 42 % [Rusn26, Anlage 2a]. Das bedeutet, dass
 wir momentan noch viel Gewinn pro Verkauf erzielen. Weil die Verkaufspreise
 fallen [Rusn26, Anlage 4a], sinkt dieser Gewinn allerdings, wenn die Kosten
 nicht durch Investitionen mitsinken.
-## Quellen
+
+### 3. Wechselmöglichkeit der Kunden
+
+Es gibt Alternativen: Japanische Hersteller liefern rund vier Fünftel aller
+Zellen [Rusn26, Anlage 4a]. Ein Wechsel ist also möglich.
+
+Kostenlos ist ein Wechsel aber nicht: Neue Lieferanten müssen erst mit
+Mustern und Audits qualifiziert werden. Die Finanzabteilung setzt dafür bei
+Wanshou 15 Mio. Yuan über zwei Jahre an [Rusn26, Anlage 7b, konstruiert].
+Vermutlich entstehen auch beim Kunden Kosten (eigene Deutung).
+
+Ob Kunden wegen des Einstiegs in den Fahrzeugbau abwandern, ist deshalb
+unsicher: Die Batteriewerke schätzen bis zu 10 %, Investor Relations keinen
+Effekt [Rusn26, Anlage 7c Nr. 7]. Beide Schätzungen stammen aus Bereichen,
+die jeweils ihre eigene Sicht vertreten. Deshalb rechnen wir die Spanne von
+0, 5 und 10 % durch.
+
+##  Quellen
 
 - [Rusn26, Szene „Der Anruf des Fonds“]
 - [Rusn26, Anlage 2b, 4a, 4c, 7c]
