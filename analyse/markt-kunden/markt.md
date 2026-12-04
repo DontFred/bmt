@@ -23,7 +23,7 @@
 Quelle: [Rusn26, Anlage 4a, 4b]
 
 **Bedeutung für Wanshou:**
-Während japanische Hersteller rund vier Fünftel aller Zellen liefern, entfallen bereits 57 % des Marktwerts auf Lithium-Ionen-Akkus (bei über 25 % erwartetem Mengenwachstum für 2002), wohingegen Wanshou in China nur nach Stückzahl beim billigsten Typ NiCd (ca. 83 Yen gegenüber ca. 509 Yen bei Li-Ionen) auf Platz 1 liegt und nach Marktwert weltweit überall hinter den großen Anbietern zurückbleibt [Rusn26, Anlage 4a]. Angesichts des allgemeinen Preisverfalls und eines Marktwertverlusts von rund 17 % im Jahr 2001 muss Wanshou für den Machterhalt dringend höhere Stückzahlen absetzen und in Lithium-Technologien investieren, was zur Hypothese passt, dass das Geld knapp ist [Rusn26, Anlage 4a].
+Die Zukunft des Markts liegt bei Lithium-Ionen: Sie machen bereits rund 57 % des Marktwerts aus, für 2002 wird gut ein Viertel mehr Stückzahl erwartet, und japanische Hersteller liefern rund vier Fünftel aller Zellen [Rusn26, Anlage 4a]. Wanshou ist in China nach Stückzahl bei Li-Ionen und NiCd die Nr. 1, liegt weltweit nach Wert aber überall hinter oder unter den größeren Anbietern [Rusn26, Anlage 4a]. Angesichts fallender Stückpreise und eines Marktwertverlusts von rund 17 % im Jahr 2001 muss Wanshou mehr Zellen absetzen und in Lithium investieren, um seine Position zu halten; das passt zur Hypothese, dass das Geld knapp wird [Rusn26, Anlage 4a].
 
 ## Quellen
 
