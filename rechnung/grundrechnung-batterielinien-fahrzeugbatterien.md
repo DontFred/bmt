@@ -77,9 +77,9 @@ Im Fünfjahreszeitraum zeigen die zusätzlichen Linien im Modell einen positiven
 
 ## Noch zu prüfen
 
-1. Annahmen und Formeln einschließlich Abschreibungen, Qualifizierung und Erprobung gegen Anlage 7a–7c und den endgültigen Modellstand abgleichen. Die Modellprüfung in #14 steht noch aus.
+1. Die Eingaben und Formeln der drei Modellblätter wurden laut Review in #35 durch eine zweite Person gegen Anlage 7a und 7b plausibilisiert. Die vorliegende Auswertung einschließlich Abschreibungen, Qualifizierung und Erprobung mit dem endgültigen Modellstand und Anlage 7c abgleichen.
 2. Mit dem Team klären, ob die zwei Wege unverändert bleiben oder gemäß #11 abgewandelt beziehungsweise kombiniert werden. Zusatzannahmen dann getrennt kennzeichnen und neu rechnen.
 3. Die Vergleichbarkeit mit der Übernahmerechnung aus #15 prüfen, insbesondere Betrachtungszeitraum und mögliche Nebenwirkungen auf das bestehende Batteriegeschäft. Der hier gezeigte Modellstand enthält für diese beiden Wege keine gesonderte Nebenwirkungsrechnung.
 4. Fundstellen und gegebenenfalls Register-IDs vor der Übernahme ins Dossier abgleichen.
 
-**Quellen:** [Rusn26, Anlage 7a–7c] und `rechnung/wanshou-rechnung.xlsx`, Blätter „Annahmen“, „Batterielinien“ und „Fahrzeugbatterien“, Stand PR #35. Die Tabellen wurden aus dem gespeicherten Modellstand übertragen; die unabhängige Prüfung gegen die Anlagen steht noch aus.
+**Quellen:** [Rusn26, Anlage 7a–7c] und `rechnung/wanshou-rechnung.xlsx`, Blätter „Annahmen“, „Batterielinien“ und „Fahrzeugbatterien“, Stand PR #35. Die Tabellen wurden aus dem gespeicherten Modellstand übertragen; die Plausibilitätsprüfung des Modells ist in #35 dokumentiert. Die Auswertung selbst ist noch mit dem endgültigen Stand abzugleichen.
