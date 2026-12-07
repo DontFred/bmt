@@ -4,13 +4,13 @@
 **Issue:** #2
 **Stand:** 01.12.2026, überarbeitet nach Review (PR #32) und Abgleich mit dem PDF
 
-Nachschlagewerk für alle Stränge: Kennzahlen und Aussagen aus Falltext und Anlagen 1–7 mit Fundstelle, Seite und Art der Angabe. Den vollständigen Wortlaut der Anlagen enthält `docs/anlagen-wanshou.xlsx`; hier stehen Kernaussage, Einordnung und Prüfung.
+Nachschlagewerk für alle Stränge: Kennzahlen und Aussagen aus Falltext und Anlagen 1–7 mit Fundstelle und Art der Angabe. Seitenzahlen nur bei wörtlichen Zitaten (`nachweise/quellen.md`); die Seiten aller Fundstellen stehen in Abschnitt 0. Den vollständigen Wortlaut der Anlagen enthält `docs/anlagen-wanshou.xlsx`; hier stehen Kernaussage, Einordnung und Prüfung.
 
 **IDs:** Jede Zeile hat eine ID, die im Claim-Evidence-Register (#3) unverändert weitergilt. Bitte in Analysen mit Fundstelle **und** ID zitieren, z. B. „Liquide Mittel rund 1.120 [Rusn26, Anlage 2a] (F-16)“. IDs werden weder neu vergeben noch umnummeriert; F-54 ist nicht belegt. Nummern aus anderen Dateien (z. B. S1 oder L1 in `analyse/stakeholder/stakeholder.md`) sind Arbeitsnummern, keine Register-IDs; ihre Zuordnung steht in Abschnitt 13.
 
 **Legende:**
-- **F** Fallfakt aus Falltext oder Anlagen. Angaben „vorläufig“ oder „interne Angabe“ gelten als Fallfakt [Rusn26, Arbeitsauftrag, S. 21].
-- **K** Annahme der Finanzabteilung aus Anlage 7, als Fallfakt geführt mit Vermerk „konstruiert“ [Rusn26, Arbeitsauftrag, S. 21].
+- **F** Fallfakt aus Falltext oder Anlagen. Angaben „vorläufig“ oder „interne Angabe“ gelten als Fallfakt [Rusn26, Arbeitsauftrag].
+- **K** Annahme der Finanzabteilung aus Anlage 7, als Fallfakt geführt mit Vermerk „konstruiert“ [Rusn26, Arbeitsauftrag].
 - **Z** Aussage einer Figur, kein Beleg ohne Stütze in den Anlagen.
 - **D** eigene Ableitung aus Fallfakten (Rechenweg angegeben).
 - **A** eigene Annahme des Teams, offengelegt, kein Beleg.
@@ -57,20 +57,20 @@ Beträge in Mio. Yuan, soweit nicht anders angegeben. Fundstellen nach dem Zitie
 
 | ID | Aussage | Fundstelle | Art |
 |---|---|---|---|
-| F-01 | Entscheidung am Montag, 20.01.2003; der Strategiekreis Neue Geschäftsfelder entscheidet gemeinsam und verbindlich | [Rusn26, Einleitung, S. 1]; [Rusn26, Arbeitsauftrag, S. 18] | F |
-| F-02 | Mitglieder: Leitungen Finanzen, Batteriewerke, Fertigungstechnik, Vertrieb, Entwicklung, Investor Relations, Vorsitz Hou. Hou bringt keine eigene Empfehlung mit | [Rusn26, Einleitung, S. 2]; [Rusn26, Szene „Sechs Tage“, S. 7] | F |
+| F-01 | Entscheidung am Montag, 20.01.2003; der Strategiekreis Neue Geschäftsfelder entscheidet gemeinsam und verbindlich | [Rusn26, Einleitung]; [Rusn26, Arbeitsauftrag] | F |
+| F-02 | Mitglieder: Leitungen Finanzen, Batteriewerke, Fertigungstechnik, Vertrieb, Entwicklung, Investor Relations, Vorsitz Hou. Hou bringt keine eigene Empfehlung mit | [Rusn26, Einleitung]; [Rusn26, Szene „Sechs Tage“] | F |
 | F-03 | Huangtu erwartet Antwort bis Ende Januar; danach führe man „auch andere Gespräche“ | [Rusn26, Einleitung, S. 2] | F (Ankündigung der Gegenseite) |
-| F-04 | Ein Einstieg bindet für Jahre Kapital, Führungskräfte und Ingenieure, die dem Batteriegeschäft fehlen | [Rusn26, Einleitung, S. 2]; [Rusn26, Arbeitsauftrag, S. 18] | F |
-| F-05 | Offene Fragen auf Tangs Deckblatt: bei Ja Geld, Schulden, Altanlagen, Fahrzeug, Personal, Rolle der Batterien, Kommunikation; bei Nein Wachstum und die 81; immer Annahmen, Frühindikatoren, Abbruchwert | [Rusn26, Szene „Sechs Tage“, S. 7] | F |
+| F-04 | Ein Einstieg bindet für Jahre Kapital, Führungskräfte und Ingenieure, die dem Batteriegeschäft fehlen | [Rusn26, Einleitung]; [Rusn26, Arbeitsauftrag] | F |
+| F-05 | Offene Fragen auf Tangs Deckblatt: bei Ja Geld, Schulden, Altanlagen, Fahrzeug, Personal, Rolle der Batterien, Kommunikation; bei Nein Wachstum und die 81; immer Annahmen, Frühindikatoren, Abbruchwert | [Rusn26, Szene „Sechs Tage“] | F |
 
 ## 2. Wanshou Energiezellen
 
 | ID | Aussage | Fundstelle | Art |
 |---|---|---|---|
-| F-06 | Gründung Mitte der 1990er in Xinhai durch Hou mit Partnern; zuerst Nickel-Cadmium (Akkuwerkzeuge, Telefone), dann zunehmend Lithium-Ionen für Mobiltelefone | [Rusn26, Anlage 1]; [Rusn26, Szene „Nachtschicht“, S. 2] | F |
+| F-06 | Gründung Mitte der 1990er in Xinhai durch Hou mit Partnern; zuerst Nickel-Cadmium (Akkuwerkzeuge, Telefone), dann zunehmend Lithium-Ionen für Mobiltelefone | [Rusn26, Anlage 1]; [Rusn26, Szene „Nachtschicht“] | F |
 | F-07 | Ende der 1990er Einstieg in Nickel-Metallhydrid und Lithium-Ionen | [Rusn26, Anlage 1] | F |
 | F-08 | 2001 qualifiziert ein großer internationaler Handyhersteller Wanshou als Lieferanten von Lithium-Ionen-Zellen | [Rusn26, Anlage 1] | F |
-| F-09 | Börsengang ein halbes Jahr vor dem Stichtag (Sommer 2002) | [Rusn26, Anlage 1]; [Rusn26, Szene „Nachtschicht“, S. 2] | F |
+| F-09 | Börsengang ein halbes Jahr vor dem Stichtag (Sommer 2002) | [Rusn26, Anlage 1]; [Rusn26, Szene „Nachtschicht“] | F |
 | F-10 | Seit Herbst 2002 Patentklage eines etablierten ausländischen Wettbewerbers in einem wichtigen Exportmarkt (Lithium-Ionen-Zellen und -Akkupacks); gefordert: Verkaufs- und Importverbot, Schadenersatz | [Rusn26, Anlage 1, 2d] | F |
 | F-11 | Umsatz 2001 rund 1.170 (Lithium-Ionen 505, Nickel-Cadmium 545, Nickel-Metallhydrid 110, Sonstiges rund 15) | [Rusn26, Anlage 2a] | F (Prospekt) |
 | F-12 | Konzernergebnis 2001: 190 | [Rusn26, Anlage 2a] | F (Prospekt) |
@@ -78,13 +78,13 @@ Beträge in Mio. Yuan, soweit nicht anders angegeben. Fundstellen nach dem Zitie
 | F-14 | 2002: Umsatz rund 2.060, Bruttogewinn rund 860, Konzernergebnis rund 590 | [Rusn26, Anlage 2a] | F (vorläufig, intern) |
 | F-15 | Operativer Cashflow 2002 rund 285 | [Rusn26, Anlage 2a] | F (vorläufig, intern) |
 | F-16 | Liquide Mittel 31.12.2002 rund 1.120; keine Bankschulden | [Rusn26, Anlage 2a] | F (vorläufig, intern) |
-| F-17 | Rund 15.000 Beschäftigte Ende 2002, weit überwiegend in der Produktion | [Rusn26, Anlage 2a]; [Rusn26, Szene „Nachtschicht“, S. 3] | F (intern) |
+| F-17 | Rund 15.000 Beschäftigte Ende 2002, weit überwiegend in der Produktion | [Rusn26, Anlage 2a]; [Rusn26, Szene „Nachtschicht“] | F (intern) |
 | F-18 | Personalaufwand rund ein Zehntel des Umsatzes (inkl. Unterkunft und Verpflegung) | [Rusn26, Anlage 2a] | F (Prospekt) |
 | F-19 | Kunden: Handyhersteller im In- und Ausland, darunter zwei große internationale; Hersteller schnurloser Telefone, Akkuwerkzeuge, Spielzeug | [Rusn26, Anlage 2b] | F |
 | F-20 | Größter Kunde knapp ein Fünftel, fünf größte rund die Hälfte des Umsatzes – **nur Januar bis April 2002** | [Rusn26, Anlage 2b] | F |
 | F-21 | Gründer und Management zusammen gut die Hälfte der Anteile; börsennotierte Aktien gut ein Viertel des Kapitals (Stand Ende 2002) | [Rusn26, Anlage 2b] | F |
-| F-22 | Arbeitsintensive, halbautomatische Linien: Handarbeit, wo keine hohe Präzision nötig ist, statt teurer Vollautomation | [Rusn26, Anlage 2c]; [Rusn26, Szene „Nachtschicht“, S. 2] | F (Unternehmensangabe) |
-| F-23 | Die meisten Produktions- und Prüfmaschinen konstruieren und bauen die eigenen Ingenieure | [Rusn26, Anlage 2c]; [Rusn26, Szene „Nachtschicht“, S. 3] | F (Unternehmensangabe) |
+| F-22 | Arbeitsintensive, halbautomatische Linien: Handarbeit, wo keine hohe Präzision nötig ist, statt teurer Vollautomation | [Rusn26, Anlage 2c]; [Rusn26, Szene „Nachtschicht“] | F (Unternehmensangabe) |
+| F-23 | Die meisten Produktions- und Prüfmaschinen konstruieren und bauen die eigenen Ingenieure | [Rusn26, Anlage 2c]; [Rusn26, Szene „Nachtschicht“] | F (Unternehmensangabe) |
 | F-77 | Kurs der Aktie nach dem Anruf des Fonds kaum bewegt; „Noch gab es nichts, was der Markt hätte bewerten können“ | [Rusn26, Szene „Der Anruf des Fonds“, S. 4] | F |
 
 ## 3. Emissionsprospekt
@@ -122,7 +122,7 @@ Beträge in Mio. Yuan, soweit nicht anders angegeben. Fundstellen nach dem Zitie
 | F-41 | Eigentümer: Beteiligungsgesellschaft der Provinz und zentralstaatlicher Industriekonzern; nach dem Verkauf zusammen ein Viertel | [Rusn26, Anlage 5] | F |
 | F-42 | Verkauf braucht Zustimmung der Provinzregierung und des Industriekonzerns | [Rusn26, Anlage 5] | F |
 | F-43 | Bisheriges Management soll mehrheitlich bleiben | [Rusn26, Anlage 5] | F |
-| F-44 | Einstiegsmodell „Kolibri“, eigene Konstruktion, auf importierten Anlagen gefertigt, seit gut einem Jahr in Serie; Hersteller aus staatlichem Maschinenbaubetrieb hervorgegangen | [Rusn26, Anlage 5]; [Rusn26, Szene „Das Werk in Huangtu“, S. 4] | F |
+| F-44 | Einstiegsmodell „Kolibri“, eigene Konstruktion, auf importierten Anlagen gefertigt, seit gut einem Jahr in Serie; Hersteller aus staatlichem Maschinenbaubetrieb hervorgegangen | [Rusn26, Anlage 5]; [Rusn26, Szene „Das Werk in Huangtu“] | F |
 | F-45 | Kapazität rund 45.000 Fahrzeuge/Jahr; Absatz 2002 rund 15.500; Mittelfeld im Einstiegssegment | [Rusn26, Anlage 5] | F |
 | F-46 | Umsatz 2002 rund 560, mehr als doppelt so hoch wie 2001 | [Rusn26, Anlage 5] | F |
 | F-47 | Ergebnis vor Steuern 2001 negativ (Unterauslastung), 2002 rund +1 | [Rusn26, Anlage 5] | F |
@@ -169,7 +169,7 @@ Maßgeblich für alle Rechenwerte ist `rechnung/wanshou-rechnung.xlsx` (#14). Hi
 | K-01 | Rechenregeln: Mio. Yuan, vor Steuern, ohne Abzinsung; Jahr 0 = Januar 2003, Jahr 1–5 = 2003–2007; nach Jahr 5 nichts angesetzt | [Rusn26, Anlage 7a] | K (konstruiert) |
 | K-02 | Nebenwirkung auf das Batteriegeschäft = Quote × 2.060 × 40 %, in jedem Jahr gleich; DB-Quote 40 % = Bruttomarge rund 42 % − Vertriebskosten rund 2 % | [Rusn26, Anlage 7a]; [Rusn26, Anlage 7c, Nr. 8] | K (konstruiert); Umsatz 2.060 und Bruttomarge rund 42 % sind Fallfakt (F-14, D-02) |
 | K-03 | Übernahme (Kaufpreis 235 ist Fallfakt, F-51; Bankschulden 340 Fallfakt, F-49): keine Tilgung der 340 im Planungszeitraum; Modernisierung 250·170·80·0·0; Entwicklung eigenes Modell 90·135·45·0·0; Händlernetz und Marke 0·20·60·45·30; Fixkosten 61 (darin 18 Zinsen) plus Ausbau 50·80·130·140·140; Kolibri-DB 4.000 Yuan in J1, ab J2 −15 / −10 / −5 % je Jahr (vorsichtig / Basis / ambitioniert); eigenes Modell ab J3: Abgabepreis 60.000, DB 8.000 Yuan, konstant | [Rusn26, Anlage 7b] | K (konstruiert) |
-| K-04 | Übernahme Mengen (Tsd.): vorsichtig Kolibri 18·16·12·8·4, eigenes Modell 0·0·5·12·20; Basis 25·28·25·18·12 und 0·0·18·45·70; ambitioniert 27·32·30·22·15 und 0·0·30·75·120. Nebenwirkung als eigene Variante mit Quote 0 / 5 / 10 %, nicht den drei Mengenfällen zugeordnet; der Auftrag verlangt alle drei Quoten [Rusn26, Arbeitsauftrag, S. 19] | [Rusn26, Anlage 7b] | K (konstruiert) |
+| K-04 | Übernahme Mengen (Tsd.): vorsichtig Kolibri 18·16·12·8·4, eigenes Modell 0·0·5·12·20; Basis 25·28·25·18·12 und 0·0·18·45·70; ambitioniert 27·32·30·22·15 und 0·0·30·75·120. Nebenwirkung als eigene Variante mit Quote 0 / 5 / 10 %, nicht den drei Mengenfällen zugeordnet; der Auftrag verlangt alle drei Quoten [Rusn26, Arbeitsauftrag] | [Rusn26, Anlage 7b] | K (konstruiert) |
 | K-05 | Linien: Investition 235 (J0); Nachrüstung 40 in J3; Qualifizierung bei Kunden 10·5·0·0·0; Fixkosten 30; Umsatz 400 bei voller Auslastung in J1; DB-Quote 35 %; Zellpreise ab J2 −15 / −10 / −5 % je Jahr bei gleicher Menge, DB-Quote bleibt 35 %; Auslastung 67 / 85 / 100 % (vorsichtig = Basis minus Umsatzanteil des größten Kunden) | [Rusn26, Anlage 7b] | K (konstruiert) |
 | K-06 | Fahrzeugbatterien: Entwicklung 35·35·20·0·0; Pilotanlage 70 in J3; Erprobung 0·5·10·10·10; Fixkosten 0·0·15·15·15; System 20.000 Yuan, Preis konstant, DB-Quote 25 % (Sensitivität zur Basis 20 %); die Abnehmer bestimmen Spezifikation und Preis (in der DB-Quote berücksichtigt); Systeme (Tsd.) vorsichtig kein Abnehmer, keine Systeme; Basis ein Abnehmer 0·0·1,5·4,5·9; ambitioniert zwei Abnehmer 0·0·3·9·18 | [Rusn26, Anlage 7b] | K (konstruiert) |
 | K-07 | Abschreibung linear: Modernisierung 10 Jahre ab Investitionsjahr; Linien 5 Jahre ab J1; Nachrüstung 5 Jahre ab J3; Pilotanlage 5 Jahre ab Investitionsjahr; Kaufpreis nicht | [Rusn26, Anlage 7a, 7b] | K (konstruiert) |
@@ -178,42 +178,42 @@ Maßgeblich für alle Rechenwerte ist `rechnung/wanshou-rechnung.xlsx` (#14). Hi
 
 ## 8. Aussagen der Figuren
 
-**Personen:** Hou Zhenbang (Gründer, Vorsitz) · Tang Xiaowen, 36 (Investor Relations) · Lin Dongping, 51 (Batteriewerke) · Pan Rui, 27 (Fertigungsingenieur) · Rong Shuhua, 42 (Finanzen) · Julian Szeto, 45 (Portfoliomanager eines Fonds) · Gao Jianguo, 56 (Beteiligungsgesellschaft der Provinz) [Rusn26, Einleitung, S. 1–2; Szenen „Nachtschicht“ bis „Die Streitrunde“, S. 2–5].
+**Personen:** Hou Zhenbang (Gründer, Vorsitz) · Tang Xiaowen, 36 (Investor Relations) · Lin Dongping, 51 (Batteriewerke) · Pan Rui, 27 (Fertigungsingenieur) · Rong Shuhua, 42 (Finanzen) · Julian Szeto, 45 (Portfoliomanager eines Fonds) · Gao Jianguo, 56 (Beteiligungsgesellschaft der Provinz) [Rusn26, Einleitung; Szenen „Nachtschicht“ bis „Die Streitrunde“].
 
 | ID | Wer | Aussage | Fundstelle | Prüfung gegen Anlagen |
 |---|---|---|---|---|
 | Z-01 | Hou | „Eine solche Entscheidung trägt das ganze Haus oder keiner“; er werde tun, was der Kreis beschließt | [Rusn26, Einleitung, S. 2] | Haltung, kein Beleg nötig |
 | Z-02 | Lin | Ein Roboter in Japan kostet so viel wie das halbe Gebäude und ist bei Modellwechsel Schrott; „Unsere Leute lernen den neuen Handgriff in einer Woche“ | [Rusn26, Szene „Nachtschicht“, S. 2] | nicht belegt; Stütze nur F-22 |
-| Z-03 | Lin | So sei man bei Nickel-Cadmium in die Spitzengruppe weltweit gekommen | [Rusn26, Szene „Nachtschicht“, S. 2] | gestützt F-32 (Spitzengruppe, nicht Marktführer) |
-| Z-04 | Lin | Zwei große internationale Handyhersteller kaufen; der erste hat vor knapp zwei Jahren qualifiziert | [Rusn26, Szene „Nachtschicht“, S. 2] | gestützt F-08, F-19 |
+| Z-03 | Lin | So sei man bei Nickel-Cadmium in die Spitzengruppe weltweit gekommen | [Rusn26, Szene „Nachtschicht“] | gestützt F-32 (Spitzengruppe, nicht Marktführer) |
+| Z-04 | Lin | Zwei große internationale Handyhersteller kaufen; der erste hat vor knapp zwei Jahren qualifiziert | [Rusn26, Szene „Nachtschicht“] | gestützt F-08, F-19 |
 | Z-05 | Lin | Prüfer der Kunden „finden weniger, als sie hoffen“ | [Rusn26, Szene „Nachtschicht“, S. 3] | nicht belegt (Qualitätsaussage) |
 | Z-06 | Lin | 855 Umsatz im 1. Halbjahr, gut vierzig Fen Bruttogewinn je Yuan; knapp die Hälfte Lithium, „jedes Quartal mehr“ | [Rusn26, Szene „Nachtschicht“, S. 3] | gestützt F-13, D-02, D-03; „jedes Quartal“ nicht belegt (nur Halbjahreswerte) |
 | Z-07 | Pan | Vorrichtungen selbst gebaut, „Kaufen wäre ein Vielfaches teurer“ | [Rusn26, Szene „Nachtschicht“, S. 3] | Eigenbau gestützt F-23; Kostenfaktor nicht belegt |
-| Z-08 | Pan | „Der Linie ist es egal, was sie baut“; wer ihm ein Produkt in tausend Handgriffe zerlege, dem baue er die Linie dazu | [Rusn26, Szene „Nachtschicht“, S. 3] | Behauptung; Tangs Frage nach größeren Produkten bleibt unbeantwortet [Rusn26, Szene „Nachtschicht“, S. 3]; Übertragbarkeit offen (#6) |
+| Z-08 | Pan | „Der Linie ist es egal, was sie baut“; wer ihm ein Produkt in tausend Handgriffe zerlege, dem baue er die Linie dazu | [Rusn26, Szene „Nachtschicht“, S. 3] | Behauptung; Tangs Frage nach größeren Produkten bleibt unbeantwortet [Rusn26, Szene „Nachtschicht“]; Übertragbarkeit offen (#6) |
 | Z-09 | Szeto | Prospekt: 81 für Fahrzeugbatterien und neue Anwendungen, 180 für batterienahe Übernahmen; „Von einer fremden Branche stand da nichts“ | [Rusn26, Szene „Der Anruf des Fonds“, S. 3] | gestützt F-27; nennt die Posten 360 und 519 nicht |
 | Z-10 | Szeto | „Fahrzeugbau ist ein Fließband aus Kapital“; Etablierte bauen seit Jahrzehnten Fahrzeuge | [Rusn26, Szene „Der Anruf des Fonds“, S. 4] | Einschätzung; teils F-71 |
 | Z-11 | Tang | „Sie haben den größten Batteriehersteller der Welt gekauft“ | [Rusn26, Szene „Der Anruf des Fonds“, S. 4] | **nicht gestützt:** in keinem Typ an der Spitze, nach Wert hinter den größeren oder nicht an der Spitze (F-31 bis F-33); eine Gesamtrangfolge nennt Anlage 4a nicht; laut Prospekt und Broschüre nur Ziel (F-24, F-37) (= #9 S1) |
 | Z-12 | Szeto | Falls an den Geschichten etwas dran sei, werde sein Fonds nicht der einzige sein, der seine Meinung „mit dem Verkaufsknopf“ sagt | [Rusn26, Szene „Der Anruf des Fonds“, S. 4] | bedingte Absicht, kein beobachtetes Verhalten; Kurs kaum bewegt F-77 (= #9 S4) |
-| Z-13 | Lin | Batterielinien laufen rund um die Uhr | [Rusn26, Szene „Der Anruf des Fonds“, S. 4] | nicht belegt; keine Auslastungsdaten (L-13) |
+| Z-13 | Lin | Batterielinien laufen rund um die Uhr | [Rusn26, Szene „Der Anruf des Fonds“] | nicht belegt; keine Auslastungsdaten (L-13) |
 | Z-14 | Lin | Falls ein großer Handykunde Wanshou für einen Risikolieferanten halte, lasse er das nächste Modell von einem zweiten Lieferanten fertigen; Japaner liefern vier von fünf Zellen; „Dann sind schnell zehn Prozent unseres Batterieumsatzes weg“ | [Rusn26, Szene „Der Anruf des Fonds“, S. 4] | 4/5 gestützt F-35; Wechsel ist eine Bedingung, kein beobachtetes Verhalten; 10 % = Obergrenze der Schätzung der Batteriewerke K-09 Nr. 7, also aus Lins eigenem Bereich, keine unabhängige Stütze (= #9 S2) |
 | Z-15 | Tang | „Die Kunden kaufen bei uns, weil wir billiger sind“ | [Rusn26, Szene „Der Anruf des Fonds“, S. 4] | nicht belegt (L-09); „kein Effekt“ ist die Schätzung der Investor Relations, also aus Tangs eigenem Bereich (K-09 Nr. 7) (= #9 S3) |
-| Z-16 | Gao | Seit dem WTO-Beitritt kaufen Familien eigene Fahrzeuge; rund ein Drittel mehr Fahrzeuge verkauft | [Rusn26, Szene „Das Werk in Huangtu“, S. 5] | +33 % = alle Kfz inkl. Importe F-60; Pkw über +50 % F-59; Private schon 2001 über 70 % F-63 → Ursache „seit WTO“ nicht belegt |
-| Z-17 | Gao | Rund 15.500 Kolibri verkauft, Werk für fast dreimal so viele gebaut | [Rusn26, Szene „Das Werk in Huangtu“, S. 5] | gestützt F-45, D-08 |
+| Z-16 | Gao | Seit dem WTO-Beitritt kaufen Familien eigene Fahrzeuge; rund ein Drittel mehr Fahrzeuge verkauft | [Rusn26, Szene „Das Werk in Huangtu“] | +33 % = alle Kfz inkl. Importe F-60; Pkw über +50 % F-59; Private schon 2001 über 70 % F-63 → Ursache „seit WTO“ nicht belegt |
+| Z-17 | Gao | Rund 15.500 Kolibri verkauft, Werk für fast dreimal so viele gebaut | [Rusn26, Szene „Das Werk in Huangtu“] | gestützt F-45, D-08 |
 | Z-18 | Gao | Neue Genehmigungen gibt es „so gut wie keine“; dieses Werk hat eine | [Rusn26, Szene „Das Werk in Huangtu“, S. 5] | Genehmigung F-52; Knappheit F-70 nur Stand 1994/95; viele bestehende Hersteller F-71 (= #9 S5) |
 | Z-19 | Gao | „Anlagen kann man erneuern […] Vertrauen muss man sich verdienen“ | [Rusn26, Szene „Das Werk in Huangtu“, S. 5] | Haltung |
-| Z-20 | Pan | In die Halle passen vier Linien, vielleicht fünf | [Rusn26, Szene „Das Werk in Huangtu“, S. 5] | Einschätzung, nicht belegt |
-| Z-21 | Lin | 235 für drei Viertel plus rund 340 Bankschulden; für die 235 baue er Batterielinien, „die ab dem ersten Jahr verdienen“ | [Rusn26, Szene „Das Werk in Huangtu“, S. 5] | 235/340 gestützt F-49, F-51; nach Anlage 7 sind die 340 im Planungszeitraum kein Abfluss: Schulden verlängert, im Zahlungsstrom nur die Zinsen in den Fixkosten (K-03, F-75), 340 nur bei Rückforderung in J1 (K-09 Nr. 5) (= #9 S8); „ab dem ersten Jahr“ gestützt K-05 (konstruiert) |
+| Z-20 | Pan | In die Halle passen vier Linien, vielleicht fünf | [Rusn26, Szene „Das Werk in Huangtu“] | Einschätzung, nicht belegt |
+| Z-21 | Lin | 235 für drei Viertel plus rund 340 Bankschulden; für die 235 baue er Batterielinien, „die ab dem ersten Jahr verdienen“ | [Rusn26, Szene „Das Werk in Huangtu“, S. 5] | 235/340 gestützt F-49, F-51; nach Anlage 7 sind die 340 im Planungszeitraum kein Abfluss: Schulden verlängert, im Zahlungsstrom nur die Zinsen in den Fixkosten (K-03, F-75), zahlungswirksam nur bei Rückforderung in J1 oder bei Fortschreibung über J5 hinaus (am Ende abziehen) (K-09 Nr. 5) (= #9 S8); „ab dem ersten Jahr“ gestützt K-05 (konstruiert) |
 | Z-22 | Pan | Japaner bauen Hybride seit fünf Jahren; irgendwann mit Lithium; „wer kann Lithium billiger als wir?“ | [Rusn26, Szene „Die Streitrunde“, S. 5] | 5 Jahre gestützt F-74, D-17; Rest Behauptung |
 | Z-23 | Lin | „Niemand baut Lithium ins Fahrzeug“; zu teuer, zu schwer, Brand, wenn eine Zelle durchgeht; Fachleute rechnen mit Jahren bis zur Serie | [Rusn26, Szene „Die Streitrunde“, S. 5] | „Niemand baut Lithium ins Fahrzeug“: teilweise gestützt, kein reines Elektrofahrzeug in nennenswerter Serie und das verbreitetste elektrifizierte Modell fährt mit Nickel-Metallhydrid (F-74); Batterie der zwei weiteren Modelle nicht genannt. „Zu teuer“: gestützt für Elektrofahrzeuge bei 10.000 Batterien im Jahr (F-67). „Jahre bis zur Serie“: gestützt (F-68, D-19). „Zu schwer“: nicht gestützt, Anlage 4d stuft die Energiedichte von Lithium-Ionen als hoch ein, die von Nickel-Metallhydrid als mittel (F-40). Brand: nicht in den Anlagen. Abgrenzung: 6e spricht von Elektrofahrzeugen; zu Lithium-Ionen bei kombiniertem Antrieb, um den es Pan geht (Z-22), sagt 6e nichts, nur der Kapazitätsbedarf ist geringer (F-69) |
-| Z-24 | Rong | Mittlerer Fall: erst im vierten Jahr mehr Geld herein als hinaus; bis dahin rund 1,1 Mrd. – ohne Kundenverluste | [Rusn26, Szene „Die Streitrunde“, S. 6] | prüfen in der Rechnung (#15) |
+| Z-24 | Rong | Mittlerer Fall: erst im vierten Jahr mehr Geld herein als hinaus; bis dahin rund 1,1 Mrd. – ohne Kundenverluste | [Rusn26, Szene „Die Streitrunde“] | prüfen in der Rechnung (#15) |
 | Z-25 | Lin | „So viel, wie wir auf der Bank haben. Im vorsichtigen Fall mehr.“ | [Rusn26, Szene „Die Streitrunde“, S. 6] | 1.120 gestützt F-16; vorsichtiger Fall prüfen (#15, #17) |
-| Z-26 | Rong | Im guten Fall nach fünf Jahren alles wieder drin, wenn die Kunden bleiben; Genehmigung und Fahrzeugbatterie nicht bezifferbar | [Rusn26, Szene „Die Streitrunde“, S. 6] | prüfen (#17); gestützt K-09 Nr. 1 |
+| Z-26 | Rong | Im guten Fall nach fünf Jahren alles wieder drin, wenn die Kunden bleiben; Genehmigung und Fahrzeugbatterie nicht bezifferbar | [Rusn26, Szene „Die Streitrunde“] | prüfen (#17); gestützt K-09 Nr. 1 |
 | Z-27 | Pan / Rong | Batteriegeschäft verdient jedes Jahr Hunderte Millionen – „Weil es das Geld selbst braucht“ | [Rusn26, Szene „Die Streitrunde“, S. 6] | Ergebnis 590 und Cashflow 285 F-14, F-15; Zuflüsse nicht angesetzt K-09 Nr. 4 |
 | Z-28 | Pan / Lin | „wir kaufen ja nur die Möglichkeit“ – „Möglichkeiten zahlen keine Löhne“ | [Rusn26, Szene „Die Streitrunde“, S. 6] | Haltung |
 | Z-29 | Tang | Hightech-Programm seit Herbst 2001; Gespräche über Luftverschmutzung und Ölimporte; „Es sind Signale, keine Zusagen“ | [Rusn26, Szene „Die Streitrunde“, S. 6] | Programm gestützt F-64; Motive nicht in Anlagen |
 | Z-30 | Lin | Entwicklung Fahrzeugbatterien rund neunzig Millionen in drei Jahren plus Pilotanlage; damit könne man jedem Fahrzeughersteller die Batterie liefern, ohne ein Fahrzeug zu bauen; „Wir sind Zulieferer […] das ist unsere Natur“ | [Rusn26, Szene „Die Streitrunde“, S. 6] | Beträge gestützt K-06, D-18 (konstruiert); dass Abnehmer kommen, offen: vorsichtig kein Abnehmer (K-06) |
 | Z-31 | Pan | Wer Lieferant und Konkurrent zugleich ist, „bestimmt wenigstens selbst, was in sein Fahrzeug kommt“ | [Rusn26, Szene „Die Streitrunde“, S. 6] | Haltung; Abnehmer bestimmen Spezifikation und Preis K-06 |
-| Z-32 | Lin | Gut 1,1 Mrd. auf der Bank; im vorsichtigen Fall reicht das keine drei Jahre; Preise fallen um zehn bis fünfzehn Prozent im Jahr | [Rusn26, Szene „Rückflug“, S. 7] | 1.120 gestützt F-16; Preisverfall ohne Prozent in F-35, Spanne nur als Szenario K-05 (konstruiert); „keine drei Jahre“ prüfen (#17) |
+| Z-32 | Lin | Gut 1,1 Mrd. auf der Bank; im vorsichtigen Fall reicht das keine drei Jahre; Preise fallen um zehn bis fünfzehn Prozent im Jahr | [Rusn26, Szene „Rückflug“] | 1.120 gestützt F-16; Preisverfall ohne Prozent in F-35, Spanne nur als Szenario K-05 (konstruiert); „keine drei Jahre“ prüfen (#17) |
 | Z-33 | Lin / Tang | „Die Frage ist, wer so lange durchhält“ – „wie lange uns niemand glaubt“; Batteriefirma, die Fahrzeuge baut, oder Fahrzeugfirma, die Batterien baut? | [Rusn26, Szene „Rückflug“, S. 7] | Leitfragen, kein Beleg nötig |
 | Z-34 | Tang | „Und wenn wir nicht einsteigen? […] Dann ist das Werk weg, und die Genehmigung auch.“ | [Rusn26, Szene „Rückflug“, S. 7] | teilweise gestützt: Die Provinz kündigt andere Gespräche an (F-03); ob das Werk an Dritte geht und die Genehmigung mitgeht, ist offen (L-01, L-11) |
 
