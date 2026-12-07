@@ -27,6 +27,16 @@ In Jahren 1 und 2 wird die erforderliche Kolibri-Menge berechnet. Ab Jahr 3 wird
 
 Bei 5 % oder 10 % Nebenwirkung steigt die erforderliche Menge, da das Modell einen zusätzlichen jährlichen Verlust im Batteriegeschäft von 41,20 beziehungsweise 82,40 Mio. Yuan ansetzt. Die obige Tabelle gilt nicht für diese Varianten.
 
+| Jahr | Operativer Überschuss bei 0 % | bei 5 % | bei 10 % |
+|---|---:|---:|---:|
+| 1 | −11,00 | −52,20 | −93,40 |
+| 2 | −40,20 | −81,40 | −122,60 |
+| 3 | +34,00 | −7,20 | −48,40 |
+| 4 | +211,49 | +170,29 | +129,09 |
+| 5 | +390,49 | +349,29 | +308,09 |
+
+Bei 0 % ist der operative Überschuss erstmals in Jahr 3 positiv; bei 5 % und 10 % erst in **Jahr 4**. Die Beträge beruhen auf den im Modell angesetzten jährlichen Nebenwirkungen; die Szenarien sind keine Prognosen.
+
 ## 2. Zusätzliche Li-Ion-Batterielinien
 
 Im Basisfall beträgt die geplante Auslastung jährlich **85 %**. Die notwendige Auslastung entspricht `Fixkosten / (Umsatz bei Vollauslastung × DB-Quote)`. Umsatz bei Vollauslastung und damit der Deckungsbeitrag sinken annahmegemäß mit dem Zellpreis.
@@ -59,6 +69,6 @@ Die operativen Überschüsse für die Jahre 1 und 2 sind im Modell null, weil no
 
 Im gespeicherten Basisstand erreicht der Fahrzeugbau den operativen Break-even ab Jahr 3, die Li-Ion-Linien in allen fünf Betriebsjahren und der Fahrzeugbatterie-Weg ab Jahr 4. Für alle drei Wege bleiben Investitionen und weitere Ausgaben außerhalb der operativen Schwelle relevant.
 
-Die Modellprüfung durch eine zweite Person steht noch aus. Insbesondere sind die Definition des operativen Überschusses und die Break-even-Methode mit **[Rusn26, Anlage 7a–7c]** abzugleichen sowie Kapazität nach Ausbau und die endgültige Abgrenzung der Wege mit dem Team zu klären. Die Ergebnisse beziehen sich auf den gespeicherten Basisstand und keine abgeschlossene strategische Entscheidung.
+Die Eingaben und Formeln der drei Modellblätter wurden laut Review in #35 von einer zweiten Person gegen Anlage 7a und 7b plausibilisiert. Die ergänzten Break-even-Werte und die endgültige Abgrenzung der Wege sind weiterhin abzugleichen. Die Kapazität nach Ausbau nennt der Fall nicht; die bisherige Kapazität ist daher keine belegte Grenze nach Ausbau. Die Ergebnisse beziehen sich auf den gespeicherten Basisstand und keine abgeschlossene strategische Entscheidung.
 
 **Quelle:** `rechnung/wanshou-rechnung.xlsx`, Stand PR #35, Blätter „Fahrzeugbau“, „Batterielinien“ und „Fahrzeugbatterien“; [Rusn26, Anlage 7a–7c].
