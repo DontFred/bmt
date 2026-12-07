@@ -42,6 +42,18 @@ Der Pkw-Markt in China wächst stark: von rund 0,72 Mio. (2001) auf voraussichtl
 **Bedeutung für Wanshou:**
 Durch den Zollabbau kommt zur inländischen Konkurrenz noch die Konkurrenz durch Importe hinzu (eigene Beispielrechnung: ein Importauto für 100.000 Yuan ab Werk kostet statt 200.000 nur noch 125.000 Yuan). Für einen Einstieg in den Pkw-Markt ist das Zeitfenster bis 2005/06 zugleich Chance und Gefahr: Das Geschäft muss bis dahin wettbewerbsfähig sein [Rusn26, Anlage 6a].
 
+### Five Forces: Einstiegssegment Pkw (Stand Januar 2003)
+
+| Kraft | Bewertung | Begründung |
+|---|---|---|
+| Rivalität | hoch | Preiskampf bei Einstiegsmodellen seit Januar 2002 (bis zu gut 20.000 Yuan, andere Hersteller folgen); sehr viele Hersteller (Anfang der 1990er rund 125, bis Ende der 1990er nur 9 geschlossen) [Rusn26, Anlage 6f] |
+| Neue Anbieter | niedrig bis mittel | Jedes neue oder erweiterte Pkw-Projekt und jedes Gemeinschaftsunternehmen braucht eine staatliche Genehmigung [Rusn26, Anlage 6f]; Importe drängen mit dem Zollabbau bis 2006 stärker herein [Rusn26, Anlage 6a] |
+| Kunden | hoch | Überwiegend Privatpersonen (2001 über 70 % der Pkw), preisbewusst im Einstiegssegment; durch viele Hersteller und mehr Importe zunehmend Alternativen [Rusn26, Anlage 6a, 6c, 6f] |
+| Lieferanten | mittel | Zölle sinken auch auf Teile, dadurch mehr Bezugsquellen [Rusn26, Anlage 6a]; *Annahme*, Datenpaket enthält zu Lieferanten wenig |
+| Ersatzprodukte | niedrig | Öffentlicher Verkehr und Zweiräder sind Alternativen, aber der Pkw-Absatz wächst 2002 um über 50 % [Rusn26, Anlage 6b]; *Annahme*, Datenpaket enthält dazu nichts |
+
+**Fazit:** Der Markt wächst stark, aber die Gewinne stehen unter Druck, vor allem durch Rivalität und Kunden. Schutz bietet bisher die Genehmigungspflicht, der aber mit dem WTO-Beitritt durch Importe bröckelt [Rusn26, Anlage 6a, 6f].
+
   
 ## Quellen
 
