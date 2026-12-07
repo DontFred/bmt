@@ -23,14 +23,15 @@
 Quelle: [Rusn26, Anlage 4a, 4b]
 
 **Bedeutung für Wanshou:**
-
 Die Zukunft des Markts liegt bei Lithium-Ionen: Sie machen bereits rund 57 % des Marktwerts aus, für 2002 wird gut ein Viertel mehr Stückzahl erwartet, und japanische Hersteller liefern rund vier Fünftel aller Zellen [Rusn26, Anlage 4a]. Wanshou ist in China nach Stückzahl bei Li-Ionen und NiCd die Nr. 1, liegt weltweit nach Wert aber überall hinter oder unter den größeren Anbietern [Rusn26, Anlage 4a]. Angesichts fallender Stückpreise und eines Marktwertverlusts von rund 17 % im Jahr 2001 muss Wanshou mehr Zellen absetzen und in Lithium investieren, um seine Position zu halten; das passt zur Hypothese, dass das Geld knapp wird [Rusn26, Anlage 4a].
 
 ### Fahrzeugmarkt China
+**Pkw:** 2001 rund 0,72 Mio. (im Inland gefertigt), 2002 gut 1,1 Mio. (über +50 %), Prognose 2003 rund 1,45 Mio. [Rusn26, Anlage 6b, 6c].
+ **Kfz gesamt** (inkl. Lkw, Busse, Importe): 2002 rund 3,3 Mio. (+33 %), Prognose 2003 rund 3,85 Mio. (+15 %) [Rusn26, Anlage 6b].
+**Private Käufer:** 2001 über 70 % der Pkw, 2002 über 50 % aller Kfz; verschiedene Grundmengen, kein Rückgang ablesbar [Rusn26, Anlage 6b, 6c].
 
-- **Pkw:** 2001 rund 0,72 Mio. (im Inland gefertigt), 2002 gut 1,1 Mio. (über +50 %), Prognose 2003 rund 1,45 Mio. [Rusn26, Anlage 6b, 6c].
-- **Kfz gesamt** (inkl. Lkw, Busse, Importe): 2002 rund 3,3 Mio. (+33 %), Prognose 2003 rund 3,85 Mio. (+15 %) [Rusn26, Anlage 6b].
-- **Private Käufer:** 2001 über 70 % der Pkw, 2002 über 50 % aller Kfz; verschiedene Grundmengen, kein Rückgang ablesbar [Rusn26, Anlage 6b, 6c].
+  **Bedeutung für Wanshou:**
+Der Pkw-Markt in China wächst stark: von rund 0,72 Mio. (2001) auf voraussichtlich 1,45 Mio. (2003), und die Käufer sind vor allem Privatpersonen [Rusn26, Anlage 6b, 6c]. Für Wanshou macht das den Fahrzeugbereich besonders interessant. Ein Einstieg in die Pkw-Herstellung wäre aber ein Schritt in eine fremde Branche. Dort läuft seit Januar 2002 ein Preiskampf bei Einstiegsmodellen mit Preissenkungen um bis zu gut 20.000 Yuan, und den Markt prägen Gemeinschaftsunternehmen mit ausländischen Herstellern [Rusn26, Anlage 6f].
 
   
 ## Quellen
