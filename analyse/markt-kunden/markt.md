@@ -33,6 +33,15 @@ Die Zukunft des Markts liegt bei Lithium-Ionen: Sie machen bereits rund 57 % des
   **Bedeutung für Wanshou:**
 Der Pkw-Markt in China wächst stark: von rund 0,72 Mio. (2001) auf voraussichtlich 1,45 Mio. (2003), und die Käufer sind vor allem Privatpersonen [Rusn26, Anlage 6b, 6c]. Für Wanshou macht das den Fahrzeugbereich besonders interessant. Ein Einstieg in die Pkw-Herstellung wäre aber ein Schritt in eine fremde Branche. Dort läuft seit Januar 2002 ein Preiskampf bei Einstiegsmodellen mit Preissenkungen um bis zu gut 20.000 Yuan, und den Markt prägen Gemeinschaftsunternehmen mit ausländischen Herstellern [Rusn26, Anlage 6f].
 
+### WTO-Beitritt
+
+- **Beitritt:** China ist seit 11.12.2001 Mitglied der WTO [Rusn26, Anlage 6a].
+- **Zölle:** Importzölle auf Pkw und Teile sinken von 80–100 % schrittweise auf 25 % bis Juli 2006 [Rusn26, Anlage 6a].
+- **Quoten und Handel:** Einfuhrquoten und Lizenzen für Pkw bis 2005; Beschränkungen für ausländische Beteiligungen im Großhandel entfallen bis 2004 [Rusn26, Anlage 6a].
+
+**Bedeutung für Wanshou:**
+Durch den Zollabbau kommt zur inländischen Konkurrenz noch die Konkurrenz durch Importe hinzu (eigene Beispielrechnung: ein Importauto für 100.000 Yuan ab Werk kostet statt 200.000 nur noch 125.000 Yuan). Für einen Einstieg in den Pkw-Markt ist das Zeitfenster bis 2005/06 zugleich Chance und Gefahr: Das Geschäft muss bis dahin wettbewerbsfähig sein [Rusn26, Anlage 6a].
+
   
 ## Quellen
 
