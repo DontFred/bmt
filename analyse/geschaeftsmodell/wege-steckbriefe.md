@@ -122,9 +122,9 @@ Zugelassen sind nur diese fünf Karten des Business Model Navigator [Rusn26, Arb
 | WS-D2 | D | *Fahrzeugbatterien* Basis: Umsatz J3 30, J5 180; DB J5 45 (konstruiert) | 1.500 × 20.000 Yuan = 30 Mio.; 9.000 × 20.000 = 180 Mio.; 180 × 0,25 = 45 (K-06) |
 | WS-D3 | D | Entwicklung + Pilotanlage *Fahrzeugbatterien* = 160, also 79 mehr als der Prospektposten 81 | 35 + 35 + 20 + 70 = 160 (K-06); 160 − 81 = 79 (F-27) |
 | WS-D4 | D | *Übernahme* Basis J5: Umsatz des eigenen Modells rund 4.200, rund 2-mal der Umsatz von Wanshou 2002 (konstruiert) | 70.000 × 60.000 Yuan = 4.200 Mio. (K-03, K-04); 4.200 ÷ 2.060 = 2,04 (F-14); ohne Kolibri, dessen Abgabepreis ab J2 Anlage 7b nicht nennt |
-| E (neu) | E | Business Model Navigator, Musterkarten Integrator, Ingredient Branding, Layer Player, No Frills, Solution Provider | Webquelle, Abruf 07.12.2026; Screenshot der fünf Karten für den Anhang fehlt noch |
+| E (neu) | E | Business Model Navigator, Musterkarten Integrator, Ingredient Branding, Layer Player, No Frills, Solution Provider | Webquelle, Abruf 07.12.2026; Screenshots im Anhang: `nachweise/anhang/bmn/` |
 
-Für `nachweise/quellen.md` (Kürzel bitte mit Morgan abstimmen): [BMN26] Business Model Navigator: Musterkarten „Integrator“ (id=23), „Ingredient Branding“ (id=22), „Layer Player“ (id=24), „No Frills“ (id=31), „Solution Provider“ (id=47). https://businessmodelnavigator.com/pattern?id=…, Zugriff am 07.12.2026 (zugelassene Zusatzquelle, nur für die Methode).
+Für `nachweise/quellen.md` (Kürzel bitte mit Morgan abstimmen): [BMN26] Business Model Navigator: Musterkarten „Integrator“ (id=23), „Ingredient Branding“ (id=22), „Layer Player“ (id=24), „No Frills“ (id=31), „Solution Provider“ (id=47). https://businessmodelnavigator.com/pattern?id=…, Zugriff am 07.12.2026, Screenshots in `nachweise/anhang/bmn/` (zugelassene Zusatzquelle, nur für die Methode). Die Fallbeispiele auf den Karten sind keine Evidenz für den Fall [Rusn26, Arbeitsauftrag].
 
 ---
 
