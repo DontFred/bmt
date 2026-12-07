@@ -69,5 +69,5 @@ Durch den Zollabbau kommt zur inländischen Konkurrenz noch die Konkurrenz durch
   
 ## Quellen
 
-- [Rusn26, Anlage 4, 6a–6c, 6f]
+- [Rusn26, Anlage 4, 6a–6f]
 - GAO-03-4; WT/L/432; Porter 1980
