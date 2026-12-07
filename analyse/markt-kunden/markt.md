@@ -54,6 +54,18 @@ Durch den Zollabbau kommt zur inländischen Konkurrenz noch die Konkurrenz durch
 
 **Fazit:** Der Markt wächst stark, aber die Gewinne stehen unter Druck, vor allem durch Rivalität und Kunden. Schutz bietet bisher die Genehmigungspflicht, der aber mit dem WTO-Beitritt durch Importe bröckelt [Rusn26, Anlage 6a, 6f].
 
+### Five Forces: Fahrzeugbatterien (Wanshou als Zulieferer, Stand Januar 2003)
+
+| Kraft | Bewertung | Begründung |
+|---|---|---|
+| Rivalität | hoch für Wanshou | Bei NiMH haben die drei größten Hersteller rund drei Viertel der Stückzahl, japanische Hersteller liefern rund vier Fünftel aller Zellen [Rusn26, Anlage 4a]; *Annahme*, Konkurrenten speziell für Fahrzeugbatterien fehlen im Datenpaket |
+| Neue Anbieter | mittel | Fahrzeugbatterien werden erst bei großen Stückzahlen günstig (NiMH mindestens 350 US-Dollar je kWh bei 10.000, 225–250 US-Dollar bei 100.000 Batterien im Jahr, zuzüglich mindestens 1.200 US-Dollar je Batterie) [Rusn26, Anlage 6e]; das Förderprogramm könnte Neueinsteiger unterstützen [Rusn26, Anlage 6d] |
+| Kunden | hoch | Kaum Abnehmer: nur zwei Hersteller bieten elektrifizierte Modelle an, darunter ein großer japanischer [Rusn26, Anlage 6f]; das Förderprogramm könnte weitere schaffen, Umfang offen [Rusn26, Anlage 6d] |
+| Lieferanten | mittel | *Annahme*, Datenpaket enthält dazu nichts |
+| Ersatzprodukte | mittel | Brennstoffzelle und Lithium-Ionen könnten NiMH in einigen Jahren ersetzen; heute ist keine der beiden serienreif [Rusn26, Anlage 6d, 6e] |
+
+**Fazit:** Anders als der Pkw-Markt ist der Markt für Fahrzeugbatterien heute noch klein; die Kunden sind wenige und mächtig. Attraktiv wird er erst, wenn mehr Hybridautos gebaut werden oder das Förderprogramm eine Serie anstößt [Rusn26, Anlage 6d, 6f].
+
   
 ## Quellen
 
