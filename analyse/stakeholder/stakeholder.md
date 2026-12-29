@@ -1,14 +1,14 @@
 # Stakeholderanalyse & Prospekt-Check
 
 **Verantwortlich:** Nick
-**Issue:** #9
-**Stand:** 01.12.2026, überarbeitet nach Review
+**Issue:** #9, #47
+**Stand:** 29.12.2026, an die Entscheidung für *Fahrzeugbatterien* angepasst
 
 **Leitfrage:** Wer gewinnt, wer verliert, wer kann blockieren? [Rusn26, Arbeitsauftrag, Analysefelder]
 
 Wir schreiben als Strategiekreis. Diese Datei legt weder Problemhypothese noch Wege noch Entscheidung fest. Sie liefert die Befunde dieses Strangs und die Folgerungen daraus (Abschnitt 8).
 
-**Wege:** vorläufig nach [Rusn26, Anlage 7b]: *Übernahme* (Übernahme von Beiyuan und Einstieg in den Fahrzeugbau), *Linien* (Zusätzliche Lithium-Ionen-Linien), *Fahrzeugbatterien* (Entwicklung und Lieferung von Fahrzeugbatterien). Die Spalten in Abschnitt 3 und 4 folgen den Wegen, die das Team in #11 festlegt.
+**Wege** nach [Rusn26, Anlage 7b]: *Übernahme* (Übernahme von Beiyuan und Einstieg in den Fahrzeugbau), *Linien* (Zusätzliche Lithium-Ionen-Linien), *Fahrzeugbatterien* (Entwicklung und Lieferung von Fahrzeugbatterien). Entschieden haben wir uns für *Fahrzeugbatterien* (Zwischendossier vom 07.12.2026, Abschnitt 1.1).
 
 **Legende:** **F** Fallfakt · **konstruiert** Annahme der Finanzabteilung aus Anlage 7, als Fallfakt geführt; ausgenommen sind laut Hinweis unter Anlage 7b Kaufpreis, Bankschulden, Absatz und Umsatz je Fahrzeug des Zielunternehmens 2002, Kreditzins sowie Umsatz, Bruttomarge und liquide Mittel 2002, die als Fallfakt ohne Vermerk gelten [Rusn26, Anlage 7b] · **Z** Aussage einer Figur, kein Beleg ohne Stütze in den Anlagen · **A** eigene Annahme. Beträge in Mio. Yuan.
 
@@ -32,7 +32,7 @@ Stakeholderanalyse nach Einfluss × Interesse. Die Methodenbegründung steht aus
 | 6 | **Zentralstaatlicher Industriekonzern** | Miteigentümer; Verkauf braucht seine Zustimmung [Rusn26, Anlage 5] | keine | **Lücke:** Interessen unbekannt |
 | 7 | **Banken (340)** | Bankschulden von rund 340 gehen über [Rusn26, Anlage 5] (Fallfakt), Zinssatz 5,31 % [Rusn26, Anlage 7b]; Rechenregeln: Schulden im Planungszeitraum verlängert, zahlungswirksam nur die Zinsen in den Fixkosten [Rusn26, Anlage 7a] (konstruiert); bei Rückforderung beim Eigentümerwechsel fließen 340 in Jahr 1 ab, bei Fortschreibung über Jahr 5 hinaus werden die 340 am Ende abgezogen [Rusn26, Anlage 7c, Nr. 5] (konstruiert); Wanshou hat keine Bankschulden [Rusn26, Anlage 2a] | Lin rechnet die 340 zum Kaufpreis hinzu [Rusn26, Szene „Das Werk in Huangtu“]; rechnerisch nicht nach Anlage 7 (S8) | Hebel **nur** bei der *Übernahme*; Kündigungsrechte unbekannt |
 | 8a | **Management Beiyuan** | soll mehrheitlich bleiben [Rusn26, Anlage 5] | keine | nach dem Kauf große Umsetzungsmacht (A) |
-| 8b | **Belegschaft Beiyuan (Huangtu)** | rund 650 Beschäftigte, knapp 20 Verkaufsstellen; Absatz 2002 rund 15.500 bei Kapazität rund 45.000 [Rusn26, Anlage 5] | Gao (Provinz) über die Belegschaft: Sie „wartet darauf, dass jemand ihr zeigt, dass es weitergeht“ [Rusn26, Szene „Das Werk in Huangtu“] | hohe Betroffenheit, geringe formale Macht; Verantwortungsgruppe laut Auftrag [Rusn26, Arbeitsauftrag] |
+| 8b | **Belegschaft Beiyuan (Huangtu)** | rund 650 Beschäftigte, knapp 20 Verkaufsstellen; Absatz 2002 rund 15.500 bei Kapazität rund 45.000 [Rusn26, Anlage 5] | Gao (Provinz) über die Belegschaft, die „darauf wartet, dass jemand ihr zeigt, dass es weitergeht“ [Rusn26, Szene „Das Werk in Huangtu“] | hohe Betroffenheit, geringe formale Macht; Verantwortungsgruppe laut Auftrag [Rusn26, Arbeitsauftrag] |
 | 9 | **Staat (Genehmigung, Hightech-Programm)** | Genehmigungspflicht für Personenfahrzeuge, bis Ende 1995 keine neuen [Rusn26, Anlage 6f] (Industriepolitik 1994); Beiyuan hat eine Genehmigung [Rusn26, Anlage 5]; Großprojekt Elektrofahrzeuge seit September 2001, Förderung offen [Rusn26, Anlage 6d] | Gao (Provinz): neue Genehmigungen „so gut wie keine“ [Rusn26, Szene „Das Werk in Huangtu“]; Tang: „Es sind Signale, keine Zusagen.“ [Rusn26, Szene „Die Streitrunde“] | **Lücke:** ob die Genehmigung beim Eigentümerwechsel erhalten bleibt |
 | 10 | **Fahrzeughersteller als Abnehmer** (*Fahrzeugbatterien*; mittelbar *Übernahme*) | Mengen: vorsichtig kein Abnehmer, Basis ein Abnehmer, ambitioniert zwei Abnehmer; die Abnehmer bestimmen Spezifikation und Preis; Umsetzungsrisiko „Abhängigkeit von Fahrzeugherstellern“ [Rusn26, Anlage 7b] (konstruiert) | Lin: „Damit können wir jedem Fahrzeughersteller die Batterie liefern“ und „Wer Lieferant und Konkurrent zugleich sein will –“ [Rusn26, Szene „Die Streitrunde“] | Ob es Abnehmer gibt, ist offen; ohne Abnehmer keine Systeme [Rusn26, Anlage 7b] (konstruiert) |
 | 11 | **Ausländischer Wettbewerber (Patentkläger)** | Klage seit Herbst 2002 in einem wichtigen Exportmarkt wegen Patenten auf Lithium-Ionen-Zellen und -Akkupacks; gefordert Verkaufs- und Importverbot sowie Schadenersatz [Rusn26, Anlage 2d] | keine | Hebel über das Gericht: Absatzverbot in einem Exportmarkt, verhindert den Weg nicht; trifft am stärksten *Linien*, weil sie genau diese Menge erhöhen (B7) |
@@ -70,7 +70,7 @@ quadrantChart
 | Provinz | Eng einbinden | Zustimmungsrecht [Rusn26, Anlage 5], Frist [Rusn26, Arbeitsauftrag] | Informieren: kein Einfluss auf Wanshou |
 | Banken | Eng einbinden | Rückforderung möglich [Rusn26, Anlage 7c, Nr. 5] (konstruiert) | Beobachten: kein Bezug [Rusn26, Anlage 2a] |
 | Batteriekunden | Eng einbinden | Nebenwirkung [Rusn26, Anlage 7b] (konstruiert) | Zufriedenstellen: Einfluss bleibt, Interesse sinkt |
-| Fonds | Eng einbinden | Verkaufsabsicht (Z), Prospekt [Rusn26, Anlage 3c] | Zufriedenstellen: beide Wege passen zum Prospekt |
+| Fonds | Eng einbinden | Verkaufsabsicht (Z), Prospekt [Rusn26, Anlage 3c] | Zufriedenstellen: beide Wege passen inhaltlich zum Prospekt |
 | Industriekonzern | Zufriedenstellen | Zustimmungsrecht [Rusn26, Anlage 5], Interesse unbekannt | Beobachten: kein Bezug |
 | Staat | Zufriedenstellen | Genehmigung [Rusn26, Anlage 6f], Förderung [Rusn26, Anlage 6d] | *Linien*: kein Bezug; *Fahrzeugbatterien*: Programm thematisch nah |
 | Management Beiyuan | Informieren (Grenze) | betroffen, nach Kauf Umsetzungsmacht (A) | Informieren |
@@ -88,7 +88,7 @@ quadrantChart
 | Stakeholder | *Übernahme* | *Linien* | *Fahrzeugbatterien* | Blockiermacht: womit, wo |
 |---|---|---|---|---|
 | **Gründer und Management** | o gespalten zwischen Option (Pan) und Risiko fürs Kerngeschäft (Lin) (Z) | + Lins bevorzugte Richtung (Z, Prüfung in #16) | + Lins Zulieferweg (Z) | entscheidet selbst; Vetorecht der Hauptversammlung nicht belegt |
-| **Fonds / Aktionäre** | − Verkaufsabsicht (Z); Spannung zum Prospekt (Abschnitt 5) | + passt zum Posten 270 [Rusn26, Anlage 3c] | + passt zum Posten 81 [Rusn26, Anlage 3c] | Kurs und Ruf (A); am stärksten bei *Übernahme* |
+| **Fonds / Aktionäre** | − Verkaufsabsicht (Z); Spannung zum Prospekt (Abschnitt 5) | + passt zum Posten 270 [Rusn26, Anlage 3c] | + Zweck passt zum Posten 81 [Rusn26, Anlage 3c]; Betrag 104 darüber (Abschnitt 5) | Kurs und Ruf (A); am stärksten bei *Übernahme* |
 | **Batteriekunden** | − Risiko Zweitlieferant; Nebenwirkung [Rusn26, Anlage 7b] (konstruiert) | o Risiko steckt in der Auslastung, vorsichtig 67 % [Rusn26, Anlage 7b] (konstruiert); Patentklage (B7) | o keine Nebenwirkung angesetzt [Rusn26, Anlage 7b] (konstruiert) | Bestellmengen; gezielt ausgelöst nur bei *Übernahme* (A) |
 | **Belegschaft Xinhai** | − Ingenieure und Führungskräfte gebunden [Rusn26, Arbeitsauftrag] | + Ausbau des eigenen Werks (A) | + Entwicklungsaufgaben (A) | formal gering |
 | **Provinz** | + Käufer und Arbeitsplätze; kann Auflagen stellen [Rusn26, Anlage 7b] (konstruiert) | o Ausweichoption: Gespräche mit anderen [Rusn26, Einleitung] | o wie *Linien* | **Zustimmung** [Rusn26, Anlage 5]; nur *Übernahme* |
@@ -115,16 +115,16 @@ quadrantChart
 
 | Posten laut Prospekt | Mio. Yuan | Vergleichswert aus Anlage 7b | Befund |
 |---|---:|---|---|
-| Ausbau Kapazität und Rohstoffe Lithium-Ionen | 270 | *Linien*: Investition 235 in Jahr 0, Nachrüstung 40 in Jahr 3, zusammen 275 (konstruiert) | passt inhaltlich; betragsmäßig knapp über dem Posten (275 zu 270) |
-| Batterien für Fahrzeuge und neue Anwendungen | 81 | *Fahrzeugbatterien*: Entwicklung 35 + 35 + 20 = 90, zusätzlich Pilotanlage 70 (konstruiert) | passt inhaltlich genau; betragsmäßig darüber |
+| Ausbau Kapazität und Rohstoffe Lithium-Ionen | 270 | *Linien*: höchster Mittelbedarf 235 (konstruiert) | passt inhaltlich und im Betrag; die Nachrüstung von 40 in Jahr 3 ist aus den Überschüssen der Linien gedeckt |
+| Batterien für Fahrzeuge und neue Anwendungen | 81 | *Fahrzeugbatterien*: höchster Mittelbedarf 185 in Jahr 4 = Entwicklung 90 + Pilotanlage 70 + Erprobung 25 bis Jahr 4; die operativen Überschüsse der Jahre 3 und 4 (−7,5 und +7,5) heben sich auf (konstruiert) | passt inhaltlich genau; Betrag 104 über dem Posten (185 − 81) |
 | Mögliche Übernahmen, die mit dem **bestehenden** Geschäft mit wiederaufladbaren Batterien **zusammenhängen** | 180 | *Übernahme*: Kaufpreis 235 | Kaufpreis liegt 55 über dem Posten (235 − 180). **Für** einen Zusammenhang spricht: Der Prospekt verknüpft Batterien mit Fahrzeugen, Versuchslinien für Lithium-Ionen-Batterien für Fahrzeuge mit kombiniertem Antrieb [Rusn26, Anlage 3b], Fahrzeuge mit kombiniertem Antrieb „könnten um 2010 zum Standard werden“ [Rusn26, Anlage 3d]; Tang: „Die Mittel für Elektrofahrzeuge stehen da nicht ohne Grund.“ (Z) [Rusn26, Szene „Der Anruf des Fonds“]. **Warum es nicht reicht:** Der Posten verlangt einen Zusammenhang mit dem *bestehenden* Geschäft; Fahrzeugbatterien sind laut Prospekt erst als Versuchslinien vorgesehen [Rusn26, Anlage 3b]. Beiyuan baut heute den Kolibri [Rusn26, Anlage 5], laut Lin Benzinfahrzeuge (Z) [Rusn26, Szene „Die Streitrunde“]; ein Zusammenhang entstünde erst über eine spätere Fahrzeugbatterie, deren Wert nicht beziffert ist [Rusn26, Anlage 7c, Nr. 1]. „Schrittweise“ [Rusn26, Anlage 3a] spricht eher gegen einen Sprung in eine fremde Branche. **Am schwersten mit dem Prospekt vereinbar.** |
 | Rückzahlung von Bankkrediten | 360 | *Übernahme*: 340 Schulden gehen über [Rusn26, Anlage 5] | Ende 2002 ist Wanshou schuldenfrei [Rusn26, Anlage 2a]; die *Übernahme* bringt wieder Schulden in den Konzern (möglicher Einwand der Fonds, A) |
 | Übrige Vorhaben und Betriebsmittel | 519 | alle Wege | nicht an Batterien gebunden; Argumentationsspielraum, kein Beleg (A) |
 | **Summe** | **1.410** | | |
 
-**Einschätzung (A):** Die *Übernahme* wäre eine wesentliche Änderung, die nach der Ankündigung im Prospekt bekannt zu geben wäre. *Linien* und *Fahrzeugbatterien* liegen inhaltlich im angekündigten Rahmen, betragsmäßig etwas darüber.
+**Einschätzung (A):** Die *Übernahme* wäre eine wesentliche Änderung, die nach der Ankündigung im Prospekt bekannt zu geben wäre. *Linien* liegen im angekündigten Rahmen. *Fahrzeugbatterien* entsprechen dem angekündigten Zweck, brauchen aber mehr als das Doppelte des Postens. Ob das „wesentlich“ ist, sagt das Datenpaket nicht; wir geben es deshalb von uns aus an der Börse bekannt.
 
-**Was wird aus den 81, wenn wir nicht übernehmen? (P-2)** Mit *Fahrzeugbatterien* setzen wir den Posten wie angekündigt um [Rusn26, Anlage 3b, 3c]. Mit *Linien* allein bleibt er ohne Vorhaben; das müssten wir den Aktionären erklären [Rusn26, Szene „Sechs Tage“].
+**Was wird aus den 81, wenn wir nicht übernehmen? (P-2)** Mit *Fahrzeugbatterien* verwenden wir die 81 wie angekündigt [Rusn26, Anlage 3b, 3c]. Die übrigen 104 nehmen wir aus dem Posten „Übrige Vorhaben und Betriebsmittel“ (519) (Annahme). Wie viel davon noch da ist, wissen wir nicht (L4); die liquiden Mittel von 1.120 [Rusn26, Anlage 2a] decken den Bedarf von 185 in jedem Fall. Mit *Linien* allein bliebe der Posten 81 ohne Vorhaben; das müssten wir den Aktionären erklären [Rusn26, Szene „Sechs Tage“].
 
 **Grenzen:** Wie viel des Nettoerlöses schon verwendet ist, sagt das Datenpaket nicht; die liquiden Mittel von rund 1.120 [Rusn26, Anlage 2a] sind nicht dasselbe. Szetos Wiedergabe des Prospekts stimmt mit 3c überein, nennt aber die Posten 360 und 519 nicht.
 
@@ -140,7 +140,8 @@ quadrantChart
 | B4 | **Fonds verkaufen für den Fall eines Einstiegs** (bedingte Absicht, Z) [Rusn26, Szene „Der Anruf des Fonds“] | Kurs und Kapitalerhöhung nicht in der Rechnung [Rusn26, Anlage 7c, Nr. 4 und 9]; trifft spätere Kapitalbeschaffung (A) | vor allem *Übernahme* | frühe, offene Kommunikation (Abschnitt 7) |
 | B5 | **Großkunde wechselt wegen des Fahrzeugbaus teilweise zum Zweitlieferanten** (Mechanismus laut Lin, Z) [Rusn26, Szene „Der Anruf des Fonds“] | Nebenwirkung: entgangener DB = Quote × 2.060 × 40 % [Rusn26, Anlage 7a]; Quote 5 % → 41,2 je Jahr, 10 % → 82,4 je Jahr (Quoten und 40 % konstruiert, Umsatz 2.060 Fallfakt [Rusn26, Anlage 2a]) | nur *Übernahme* | Kunden direkt informieren; Reihenfolge gegenüber der Börsenbekanntgabe offen (L5) |
 | B6 | **Größter Kunde fällt als Abnehmer der zusätzlichen Linien aus** (Lesart, A; Kundenrisiko der Finanzabteilung, nicht Lins Mechanismus) | vorsichtiger Fall: Auslastung = Basis 85 % abzüglich Umsatzanteil des größten Kunden = 67 % [Rusn26, Anlage 7b] (konstruiert); keine Nebenwirkung auf Bestandskunden angesetzt [Rusn26, Anlage 7b] (konstruiert) | *Linien* | Abnehmer vor der Investition binden |
-| B7 | **Patentklage führt zu Verkaufs- und Importverbot** in einem wichtigen Exportmarkt [Rusn26, Anlage 2d] | nicht in der Rechnung; trifft Lithium-Ionen-Zellen und -Akkupacks und damit am stärksten den Ausbau dieser Kapazität (A) | vor allem *Linien* | Ausgang der Klage als Bedingung bzw. Frühindikator für die Investition (A) |
+| B7 | **Patentklage führt zu Verkaufs- und Importverbot** in einem wichtigen Exportmarkt [Rusn26, Anlage 2d] | nicht in der Rechnung; trifft Lithium-Ionen-Zellen und -Akkupacks und damit am stärksten den Ausbau dieser Kapazität (A) | vor allem *Linien* | Ausgang der Klage als Bedingung für die Investition (A) |
+| B8 | **Kein Fahrzeughersteller nimmt ab** [Rusn26, Anlage 7b] (konstruiert) | vorsichtiger Fall: keine Systeme, kein Umsatz [Rusn26, Anlage 7b] (konstruiert) | *Fahrzeugbatterien* | Investitionen an Zusagen von Abnehmern knüpfen (A); das Abbruchkriterium legt das Team in #24 fest |
 
 ---
 
@@ -148,17 +149,17 @@ quadrantChart
 
 | Gruppe | *Übernahme* | *Linien* | *Fahrzeugbatterien* |
 |---|---|---|---|
-| **Aktionäre und Fonds** | Börsenbekanntgabe (Abschnitt 5); erklären, warum der Kauf mit dem Batteriegeschäft „zusammenhängt“, woher das Geld kommt und was mit den 340 geschieht. Keine Superlative: Wanshou ist in keinem Batterietyp weltweit Marktführer [Rusn26, Anlage 4a]; belegbar ist „in China der führende Hersteller“ bei Lithium-Ionen und Nickel-Cadmium nach Stückzahl [Rusn26, Anlage 3a]. | Ausbau zum Posten 270 (Betrag knapp darüber, Abschnitt 5); erklären, was aus den 81 wird | Umsetzung des Postens 81; offen sagen, dass Systeme frühestens ab Jahr 3 angesetzt sind [Rusn26, Anlage 7b] (konstruiert) |
+| **Aktionäre und Fonds** | Börsenbekanntgabe (Abschnitt 5); erklären, warum der Kauf mit dem Batteriegeschäft „zusammenhängt“, woher das Geld kommt und was mit den 340 geschieht. Keine Superlative: Wanshou ist in keinem Batterietyp weltweit Marktführer [Rusn26, Anlage 4a]; belegbar ist „in China der führende Hersteller“ bei Lithium-Ionen und Nickel-Cadmium nach Stückzahl [Rusn26, Anlage 3a]. | Ausbau zum Posten 270; erklären, was aus den 81 wird | Umsetzung des Postens 81; offen sagen, dass der Weg 104 mehr braucht und Systeme frühestens ab Jahr 3 (2005) angesetzt sind [Rusn26, Anlage 7b] (konstruiert) |
 | **Kunden** | persönlich: Batterielinien, Qualität und Lieferfähigkeit bleiben (Reihenfolge gegenüber der Börse offen, L5); nur zusagen, was der Umsetzungsplan hält (#23) | Lieferfähigkeit, Kapazität | kein Wettbewerb mit Kunden (A; vgl. Lin [Rusn26, Szene „Die Streitrunde“]) |
 | **Belegschaft Xinhai** | wer nach Huangtu wechselt, wer bleibt | Ausbau | Entwicklungsaufgaben |
-| **Beschäftigte Huangtu** | Perspektive des Werks | klare Antwort an die Provinz bis Ende Januar [Rusn26, Arbeitsauftrag] | wie *Linien* |
+| **Beschäftigte Huangtu** | Perspektive des Werks | Absage an die Provinz bis Ende Januar [Rusn26, Arbeitsauftrag] | **entschieden:** Absage an die Provinz bis Ende Januar; Termin und Zuständigkeit legt das Team in #23 fest |
 
 ---
 
 ## 8. Bedeutung für die Wege und die Entscheidung (G-4)
 
-1. **Für die Wege (#11):** Nur die *Übernahme* braucht fremde Zustimmungen (Provinzregierung und Konzern [Rusn26, Anlage 5]), hängt am offenen Übergang der Genehmigung und kann sich durch die Banken um 340 verteuern. Sie steht im Spannungsverhältnis zum Prospekt. *Linien* und *Fahrzeugbatterien* kann Wanshou ohne fremde Zustimmung umsetzen, hängen aber an Kunden bzw. Abnehmern, sie liegen inhaltlich im angekündigten Rahmen des Prospekts (Abschnitt 4 und 5). Legt das Team in #11 abgewandelte oder kombinierte Wege fest, prüfen wir sie mit denselben Tabellen.
-2. **Für die Entscheidungsmatrix (#21):** Vorschlag für das Kriterium „Stakeholder-Akzeptanz und Blockaderisiko“. Die Gewichte legt das Team vor der Bewertung fest. Das Kundenrisiko steckt schon in der Rechnung (Nebenwirkung bei *Übernahme*, Auslastung bei *Linien*, Abnehmerzahl bei *Fahrzeugbatterien* [Rusn26, Anlage 7b], konstruiert) und zählt in der Matrix nur als nicht beziffertes Vertrauensrisiko, sonst zählt es doppelt.
+1. **Für die Wege (#11):** Nur die *Übernahme* braucht fremde Zustimmungen (Provinzregierung und Konzern [Rusn26, Anlage 5]), hängt am offenen Übergang der Genehmigung und kann sich durch die Banken um 340 verteuern. Sie steht im Spannungsverhältnis zum Prospekt. *Linien* und *Fahrzeugbatterien* kann Wanshou ohne fremde Zustimmung umsetzen, sie hängen aber an Kunden bzw. Abnehmern. Beide passen inhaltlich zum Prospekt; *Fahrzeugbatterien* brauchen 104 mehr als den Posten (Abschnitt 4 und 5).
+2. **Für die Entscheidungsmatrix (#21):** Zustimmungen und Abhängigkeit von Dritten zählen im Kriterium „Umsetzbarkeit“ (15 %), die Rückforderung der Bankschulden nur bei „Finanzierbarkeit“ (Zwischendossier, Tabelle 13). Ein eigenes Stakeholder-Kriterium gibt es nicht. Das Kundenrisiko steckt schon in der Rechnung (Nebenwirkung bei *Übernahme*, Auslastung bei *Linien*, Abnehmerzahl bei *Fahrzeugbatterien* [Rusn26, Anlage 7b], konstruiert) und zählt deshalb in der Matrix nicht noch einmal beim Kerngeschäft.
 3. **Für die Problemhypothese (#10):** Eine befristete Gelegenheit (Werk mit Genehmigung, Frist Ende Januar) steht gegen das Vertrauen der Kunden, auf dem das Kerngeschäft beruht, und das des Kapitalmarkts, das künftige Finanzierung betrifft. Das ist ein Baustein, keine Formulierung. Die Hypothese muss auch durch einen Verzicht lösbar bleiben (K2-4).
 
 ---
