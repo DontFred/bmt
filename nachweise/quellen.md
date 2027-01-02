@@ -23,4 +23,12 @@ Bewertung der Zusatzquellen nach Herkunft, Datum und Abgrenzung: `claim-evidence
 
 [Rusn26] Rusnjak: Zehntausend Hände – Eine Linie, an der nichts stand. Fallstudie mit Datenpaket (Falltext und Anlagen 1–7); Lehrmaterial zum Modul Business Model Transformation, 2026.
 
-<!-- Zusatzquellen ergänzen, sobald verwendet -->
+### Methodenliteratur (nur für Methoden, kein Beleg für Fallfakten)
+
+[BMN26] Business Model Navigator: Musterkarten „Integrator“, „Ingredient Branding“, „Layer Player“, „No Frills“ und „Solution Provider“. https://businessmodelnavigator.com, Zugriff am 07.12.2026; Screenshots in `nachweise/anhang/bmn/`.
+
+[Port80] Porter, M. E.: Competitive Strategy; Free Press, New York, 1980.
+
+[PrHa90] Prahalad, C. K.; Hamel, G.: The Core Competence of the Corporation; Harvard Business Review 68 (3), 1990, S. 79–91.
+
+[ScBi18] Schawel, C.; Billing, F.: Top 100 Management Tools, 6. Auflage; Springer Gabler, Wiesbaden, 2018, https://doi.org/10.1007/978-3-658-18917-4.
