@@ -2,7 +2,7 @@
 
 **Verantwortlich:** Morgan
 **Issue:** #2
-**Stand:** 01.12.2026, überarbeitet nach Review (PR #32) und Abgleich mit dem PDF
+**Stand:** 02.01.2027, D-20 bis D-30 und A-02 bis A-08 ergänzt
 
 Nachschlagewerk für alle Stränge: Kennzahlen und Aussagen aus Falltext und Anlagen 1–7 mit Fundstelle und Art der Angabe. Seitenzahlen nur bei wörtlichen Zitaten (`nachweise/quellen.md`); die Seiten aller Fundstellen stehen in Abschnitt 0. Den vollständigen Wortlaut der Anlagen enthält `docs/anlagen-wanshou.xlsx`; hier stehen Kernaussage, Einordnung und Prüfung.
 
@@ -240,6 +240,17 @@ Maßgeblich für alle Rechenwerte ist `rechnung/wanshou-rechnung.xlsx` (#14). Hi
 | D-17 | „seit fünf Jahren“ Hybride | Dezember 1997 bis Januar 2003 | gut 5 Jahre ✓ |
 | D-18 | Entwicklung Fahrzeugbatterien | 35 + 35 + 20 = 90 | ✓ Lins „rund neunzig Millionen“ |
 | D-19 | Zeitachse Lithium-Ionen im Elektrofahrzeug (F-68) | Annahme: gezählt ab dem Berichtsdatum Juni 2000. Untergrenze: 3 + 2 = 5 Jahre, Juni 2000 + 5 = Juni 2005. Obergrenze der Spanne: 4 + 2 = 6 Jahre, Juni 2000 + 6 = Juni 2006. Planjahre nach K-01: 2005 = Jahr 3, 2006 = Jahr 4 | frühestens Mitte 2005 bis Mitte 2006, also Jahr 3–4; „mindestens“ heißt: nicht früher, später möglich |
+| D-20 | Höchster Mittelbedarf im Basisfall | tiefster Stand des kumulierten Zahlungsstroms: *Übernahme* bei 0 / 5 / 10 % Nebenwirkung in Jahr 3 −1.102,2 / −1.225,8 / −1.349,4; *Linien* in Jahr 0 −235; *Fahrzeugbatterien* in Jahr 4 −185 (Rechnung: `rechnung/wanshou-rechnung.xlsx`) | 1.102 / 1.226 / 1.349; 235; 185 (konstruiert). Nur die *Übernahme* kann die liquiden Mittel von 1.120 übersteigen (F-16), und zwar schon ab rund 0,7 % Nebenwirkung (D-24) |
+| D-21 | Mittelbedarf der *Übernahme*, wenn die Banken zurückfordern | 340 fließen in Jahr 1 ab (K-09 Nr. 5): 1.102,2 + 340; 1.225,8 + 340; 1.349,4 + 340 | 1.442 / 1.566 / 1.689 bei 0 / 5 / 10 % (konstruiert); übersteigt 1.120 in jedem Fall |
+| D-22 | Kumulierter Zahlungsstrom Ende Jahr 5 im Basisfall | Summe der Zahlungsströme Jahr 0 bis 5 (Rechnung: `rechnung/wanshou-rechnung.xlsx`) | *Übernahme* −575 / −781 / −987 bei 0 / 5 / 10 %; *Linien* +47,3; *Fahrzeugbatterien* −165,0 (konstruiert) |
+| D-23 | Rückstand *Fahrzeugbatterien* auf *Linien* Ende Jahr 5 | 47,3 − (−165,0) = 212,3 | rund 212 (konstruiert) |
+| D-24 | Nebenwirkung, ab der die liquiden Mittel nicht reichen | Puffer bei 0 %: 1.120 − 1.102,2 = 17,8; bis zum Tiefpunkt drei Jahre: Quote × 2.060 × 0,40 × 3 = Quote × 2.472; 17,8 ÷ 2.472 = 0,0072 | rund 0,7 % (konstruiert) |
+| D-25 | Break-even-Menge der *Übernahme* in Jahr 2 bei 5 % | (141 Fixkosten + 41,2 Nebenwirkung) Mio. ÷ 3.600 Yuan DB je Kolibri = 50.611,1, aufgerundet 50.612 | über der Kapazität von rund 45.000 (F-45); geplant sind 28.000 (K-04) (konstruiert) |
+| D-26 | DB-Quote im Fahrzeugbau | Kolibri in Jahr 1: 4.000 ÷ 36.000 = 0,111; eigenes Modell: 8.000 ÷ 60.000 = 0,133 | rund 11 bis 13 % gegenüber 40 % im Batteriegeschäft (K-02) (konstruiert) (= #5 GM-D2) |
+| D-27 | Geplante Menge und Werkskapazität | Jahr 4: 18.000 + 45.000 = 63.000; ÷ 45.000 = 1,40. Jahr 5: 12.000 + 70.000 = 82.000; ÷ 45.000 = 1,82 | 140 % bzw. 182 % der heutigen Kapazität (F-45, K-04) (konstruiert); die Investition für den Ausbau nennt Anlage 7b nicht gesondert (= #6 TO-D2) |
+| D-28 | *Fahrzeugbatterien* ohne Abnehmer | DB entfällt: 300 Umsatz in Jahr 3 bis 5 × 0,25 = 75; −165 − 75 = −240 | kumuliert −240 Ende Jahr 5, höchster Mittelbedarf 240 statt 185, wenn alle Ausgaben weiterlaufen (konstruiert) |
+| D-29 | *Fahrzeugbatterien* und Prospektposten | 185 − 81 = 104 | 104 mehr als der Posten (F-27, K-06) |
+| D-30 | *Übernahme* mit vorsichtigen statt geplanten Mengen des eigenen Modells | Basis 18.000 + 45.000 + 70.000 = 133.000; vorsichtig 5.000 + 12.000 + 20.000 = 37.000; Differenz 96.000 × 8.000 Yuan DB = 768 Mio. Zum Vergleich 10 % Nebenwirkung: 82,4 × 5 = 412 | 768 weniger bis Ende Jahr 5 (K-03, K-04) (konstruiert); wirkt stärker als 10 % Nebenwirkung |
 
 ## 10. Lücken im Datenpaket
 
@@ -279,6 +290,13 @@ Befund zur Evidenzlage, keine Festlegung von Wegen oder Entscheidung:
 | ID | Annahme | Fundstelle | Warum Annahme |
 |---|---|---|---|
 | A-01 | Die *Übernahme* wäre eine wesentliche Änderung der Mittelverwendung im Sinne der Ankündigung im Prospekt | [Rusn26, Anlage 3a, 3c] | „wesentlich“ definiert das Datenpaket nicht (F-28) (= #9 S7) |
+| A-02 | Planannahme: 5 % Nebenwirkung auf das Batteriegeschäft | [Rusn26, Anlage 2b, 7c, Nr. 7] | Die Schätzungen im Haus reichen von 0 bis 10 %, keine ist belegt. Veranschaulichung: Der größte Kunde (knapp ein Fünftel, F-20) verlagert ein Viertel seiner Menge |
+| A-03 | Die Stellung im Fahrzeugmarkt ist für *Fahrzeugbatterien* nach Jahr 5 mindestens 212 wert | [Rusn26, Anlage 7c, Nr. 2] | Der Wert nach Jahr 5 ist nicht beziffert; 212 ist der Mindestwert aus D-23, kein Nachweis, dass er erreicht wird |
+| A-04 | Die Linien müssen nach fünf Jahren für 235 ersetzt werden | [Rusn26, Anlage 7b, 7c, Nr. 3] | Anlage 7c verlangt, Ersatzinvestitionen zu berücksichtigen oder begründet wegzulassen; Zeitpunkt und Betrag nennt sie nicht |
+| A-05 | Die 104 über dem Prospektposten kommen aus „Übrige Vorhaben und Betriebsmittel“ (519) | [Rusn26, Anlage 3c] | Wie viel davon noch vorhanden ist, sagt das Datenpaket nicht (L-04) |
+| A-06 | *Fahrzeugbatterien* starten mit Nickel-Metallhydrid für Fahrzeuge mit kombiniertem Antrieb, Lithium-Ionen folgen nach der Serienreife | [Rusn26, Anlage 3b, 6e, 6f] | Anlage 7b nennt den Batterietyp nicht; Stütze: F-26, F-68, F-74 |
+| A-07 | Ab Jahr 6 sind 18.000 Systeme mit zwei Abnehmern möglich | [Rusn26, Anlage 7b] | Menge aus dem ambitionierten Fall (K-06); zusätzliche Fertigungskapazität ist nicht beziffert |
+| A-08 | Der Kostenvorteil beruht eher auf vermiedenem Kapital als auf niedrigen Löhnen allein | [Rusn26, Anlage 2a, 2c] | Kostenvergleiche fehlen; Stütze: F-18, D-02 (= #5 GM-A1) |
 
 ## 13. Zuordnung der Arbeitsnummern aus #9
 
@@ -303,6 +321,8 @@ Befund zur Evidenzlage, keine Festlegung von Wegen oder Entscheidung:
 | L7 | eigene Genehmigung für Modernisierung oder eigenes Modell | L-17 |
 | Z1 | Zitierweise „Einleitung“ | keine Registerzeile; Zitierfrage für #3. Nicht mit Z-01 verwechseln |
 | – | Tang: „Dann ist das Werk weg, und die Genehmigung auch.“ (Abschnitt 4 in #9) | Z-34 |
+
+**Arbeitsnummern aus #5 und #6**, die das Register übernimmt: GM-A1 → A-08, GM-D2 → D-26, TO-D2 → D-27.
 
 ---
 
